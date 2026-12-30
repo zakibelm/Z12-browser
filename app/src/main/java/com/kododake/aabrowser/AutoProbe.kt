@@ -23,13 +23,24 @@ internal object AutoProbe {
         fun report(status: String) {
             handler.removeCallbacksAndMessages(null)
             if (!dialog.isShowing || activity.isDestroyed) return
-            val last = activity.getSharedPreferences("auto_probe", Context.MODE_PRIVATE)
-                .getLong("last_root", 0)
-            val contact = if (last == 0L) "aucun depuis la mise à jour 1.3.0"
-                else DateFormat.getDateTimeInstance().format(Date(last))
-            dialog.setMessage("z12 Browser ${BuildConfig.VERSION_NAME} • Android ${android.os.Build.VERSION.RELEASE}\n\n" +
-                "Service audio local — $status\n\nDernier accès d’Android Auto au catalogue — $contact\n\n" +
-                "Ce test local ne confirme pas la présence dans le lanceur. Charge un flux audio sur le téléphone avant la connexion.")
+            val prefs = activity.getSharedPreferences("auto_probe_14", Context.MODE_PRIVATE)
+            fun time(key: String): String {
+                val value = prefs.getLong(key, 0L)
+                return if (value == 0L) "—" else DateFormat.getDateTimeInstance().format(Date(value))
+            }
+            dialog.setMessage("""
+                z12 ${BuildConfig.VERSION_NAME} • Android ${android.os.Build.VERSION.RELEASE}
+
+                Test local — $status
+
+                Dernières demandes depuis la 1.4.0
+                Android Auto • Connexion — ${time("auto")}
+                Android Auto • Catalogue — ${time("catalog")}
+                Autre client auto autorisé — ${time("other")}
+                Client inconnu refusé — ${time("rejected")}
+
+                Un tiret indique qu’aucune demande n’a été enregistrée. Un refus peut venir d’une autre application. Vérifie ces dates après connexion à la voiture.
+            """.trimIndent())
         }
         browser = MediaBrowser(activity, ComponentName(activity, RideBrowser::class.java),
             object : MediaBrowser.ConnectionCallback() {
@@ -43,7 +54,11 @@ internal object AutoProbe {
                     }
                     browser.subscribe(browser.root, object : MediaBrowser.SubscriptionCallback() {
                         override fun onChildrenLoaded(id: String, items: MutableList<MediaBrowser.MediaItem>) {
-                            report(if (items.isEmpty()) "OK, aucun flux chargé" else "OK, flux disponible")
+                            report(when (items.firstOrNull()?.mediaId) {
+                                "current" -> "OK, lecture chargée"
+                                "test" -> "OK, test audio disponible"
+                                else -> "catalogue incomplet"
+                            })
                         }
                         override fun onError(id: String) = report("catalogue inaccessible")
                     })

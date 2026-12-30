@@ -27,22 +27,35 @@ class RideBrowser : MediaBrowserService(), ServiceConnection {
     }
     override fun onServiceDisconnected(name: ComponentName) {}
     override fun onGetRoot(pkg: String, uid: Int, extras: Bundle?): BrowserRoot? {
-        if (pkg !in listOf(packageName, "com.google.android.projection.gearhead",
-                "com.android.car.media", "com.google.android.apps.automotive.media")) return null
-        if (pkg == "com.google.android.projection.gearhead") {
-            getSharedPreferences("auto_probe", MODE_PRIVATE).edit()
-                .putLong("last_root", System.currentTimeMillis()).apply()
+        val accepted = pkg in setOf(packageName, AUTO, "com.android.car.media",
+            "com.google.android.apps.automotive.media")
+        if (pkg != packageName) {
+            val key = if (pkg == AUTO) "auto" else if (accepted) "other" else "rejected"
+            record(key)
         }
-        return BrowserRoot("root", null)
+        return if (accepted) BrowserRoot("root", null) else null
     }
+
+    private fun record(key: String) {
+        getSharedPreferences("auto_probe_14", MODE_PRIVATE).edit()
+            .putLong(key, System.currentTimeMillis()).apply()
+    }
+
     override fun onLoadChildren(id: String, result: Result<MutableList<MediaBrowser.MediaItem>>) {
         val items = mutableListOf<MediaBrowser.MediaItem>()
-        if (id == "root" && playback?.session?.isActive == true) {
-            val track = MediaDescription.Builder().setMediaId("current")
-                .setTitle("z12 • Flux audio").build()
+        if (id == "root") {
+            if (currentBrowserInfo.packageName == AUTO) record("catalog")
+            val active = playback?.session?.isActive == true
+            val track = MediaDescription.Builder()
+                .setMediaId(if (active) "current" else "test")
+                .setTitle(if (active) "z12 • Lecture en cours" else "Test audio • Deux bips")
+                .setSubtitle(if (active) "z12 Browser" else "2 secondes • Hors ligne").build()
             items.add(MediaBrowser.MediaItem(track, MediaBrowser.MediaItem.FLAG_PLAYABLE))
         }
         result.sendResult(items)
+    }
+    companion object {
+        const val AUTO = "com.google.android.projection.gearhead"
     }
     override fun onDestroy() {
         playback?.catalogChanged = null
@@ -91,13 +104,25 @@ class RideService : Service() {
             }.build()
         session = MediaSession(this, "z12").apply {
             setPlaybackState(PlaybackState.Builder()
+                .setActions(PlaybackState.ACTION_PLAY_FROM_MEDIA_ID)
                 .setState(PlaybackState.STATE_NONE, PlaybackState.PLAYBACK_POSITION_UNKNOWN, 0f).build())
             setMetadata(MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, "z12 Browser").build())
             setCallback(object : MediaSession.Callback() {
                 override fun onPlay() = play()
                 override fun onPause() = pause()
                 override fun onStop() = finishStream()
-                override fun onPlayFromMediaId(id: String?, extras: Bundle?) { if (id == "current") play() }
+                override fun onPlayFromMediaId(id: String?, extras: Bundle?) {
+                    when (id) {
+                        "current" -> play()
+                        "test" -> if (player == null) runCatching {
+                            startForegroundService(Intent(this@RideService, RideService::class.java).setAction("test"))
+                        }.onFailure {
+                            session.setPlaybackState(PlaybackState.Builder()
+                                .setState(PlaybackState.STATE_ERROR, 0, 0f)
+                                .setErrorMessage("Ouvre z12 sur le téléphone à l’arrêt").build())
+                        }
+                    }
+                }
                 override fun onPlayFromSearch(query: String?, extras: Bundle?) = play()
             })
         }
@@ -107,6 +132,7 @@ class RideService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, id: Int): Int {
         when (intent?.action) {
+            "test" -> if (player == null) load(null, 0)
             "pause" -> pause()
             "play" -> play()
             "stop" -> finishStream()
@@ -122,7 +148,7 @@ class RideService : Service() {
         player?.setDisplay(holder)
     }
 
-    private fun load(uri: Uri, position: Long) {
+    private fun load(uri: Uri?, position: Long) {
         clearPlayer()
         wanted = true
         session.isActive = true
@@ -146,7 +172,11 @@ class RideService : Service() {
                     if (wanted) play() else update("En pause")
                 }
             }
-            p.setDataSource(uri.toString())
+            if (uri == null) {
+                resources.openRawResourceFd(R.raw.auto_test).use {
+                    p.setDataSource(it.fileDescriptor, it.startOffset, it.length)
+                }
+            } else p.setDataSource(uri.toString())
             p.prepareAsync()
         }.onFailure { finishStream("Impossible de lire ce flux") }
     }
@@ -213,7 +243,7 @@ class RideService : Service() {
         clearPlayer()
         session.isActive = false
         catalogChanged?.invoke()
-        session.setPlaybackState(PlaybackState.Builder().setState(PlaybackState.STATE_STOPPED,0,0f).build())
+        session.setPlaybackState(PlaybackState.Builder().setActions(PlaybackState.ACTION_PLAY_FROM_MEDIA_ID).setState(PlaybackState.STATE_STOPPED,0,0f).build())
         status = message
         changed?.invoke()
         stopForeground(STOP_FOREGROUND_REMOVE)

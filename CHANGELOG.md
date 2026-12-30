@@ -1,5 +1,11 @@
 # Historique de z12 Browser
 
+## 1.4.0 · version de test 5
+
+- Piste de test locale de deux secondes quand aucun flux n’est chargé. Lecture uniquement sur sélection.
+- Diagnostic séparant connexion Android Auto, consultation du catalogue, autres clients automobiles et demandes refusées.
+- La présence de l’icône dans le lanceur reste à vérifier sur le véhicule.
+
 ## 1.3.0 · version de test 4
 
 - Android Auto reçoit uniquement le service audio. Suppression des déclarations de lancement de l’activité web en voiture et du niveau minimal de la bibliothèque de modèles automobiles.

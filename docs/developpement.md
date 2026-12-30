@@ -13,20 +13,20 @@ java -version
 bash gradlew :app:assembleDebug
 ```
 
-Sous Windows, utilise `gradlew.bat :app:assembleDebug`. Les réglages sont dans [app/build.gradle.kts](../app/build.gradle.kts). La version 1.3.0 produit un APK sous `app/build/outputs/apk/debug/` et une copie renommée sous `app/build/renamedApks/debug/`.
+Sous Windows, utilise `gradlew.bat :app:assembleDebug`. Les réglages sont dans [app/build.gradle.kts](../app/build.gradle.kts). La version 1.4.0 produit un APK sous `app/build/outputs/apk/debug/` et une copie renommée sous `app/build/renamedApks/debug/`.
 
 ## Vérifier l’APK
 
 Pour la copie renommée, depuis la racine du projet sous Linux ou macOS, exécute ces commandes. Adapte la variable APK pour contrôler un autre fichier.
 
 ```bash
-APK=app/build/renamedApks/debug/z12-Browser-1.3.0_debug.apk
+APK=app/build/renamedApks/debug/z12-Browser-1.4.0_debug.apk
 TOOLS="$ANDROID_HOME/build-tools/37.0.0"
 "$TOOLS/apksigner" verify --verbose --print-certs "$APK"
 "$TOOLS/aapt2" dump badging "$APK" | head -n 5
 ```
 
-Vérifie les valeurs `app.z12.browser`, `versionCode=4`, `versionName=1.3.0` et `minSdkVersion=29`. Compare le certificat à celui d’un APK de confiance. L’empreinte SHA-256 du **certificat de test** des versions 1.0.0, 1.1.0, 1.2.0 et 1.3.0 distribuées initialement est la suivante.
+Vérifie les valeurs `app.z12.browser`, `versionCode=5`, `versionName=1.4.0` et `minSdkVersion=29`. Compare le certificat à celui d’un APK de confiance. L’empreinte SHA-256 du **certificat de test** des versions 1.0.0, 1.1.0, 1.2.0, 1.3.0 et 1.4.0 distribuées initialement est la suivante.
 
 ```text
 16d2fd9e59a9aa7465a2ace8ea7280e64ac2f49e4664bf6b8d32ab3d5fe7068b
@@ -44,7 +44,7 @@ bash gradlew :app:connectedDebugAndroidTest
 
 La dernière commande nécessite un émulateur ou un téléphone de test autorisé. [Z12CapacityTest](../app/src/androidTest/java/com/kododake/aabrowser/Z12CapacityTest.kt) vérifie douze raccourcis, la réutilisation d’une case vide et la restauration de douze onglets avec leur index actif.
 
-Pour la version 1.3.0, la compilation debug et la signature ont été vérifiées. Les scénarios suivants restent à valider sur appareil.
+Pour la version 1.4.0, la compilation debug et la signature ont été vérifiées. Les scénarios suivants restent à valider sur appareil.
 
 | Essai | Résultat attendu |
 | --- | --- |
@@ -68,7 +68,7 @@ Sur appareil de test, vérifier que le bouton **Ouvrir** reste absent sous Andro
 
 ## Tester le service Android Auto
 
-Sur un appareil de test, vérifier au démarrage à froid que **Diagnostic Android Auto** affiche un catalogue vide sans modifier la date du dernier accès du véhicule. Charger un flux puis vérifier la présence de la piste et sa disparition après **Stop**. Refaire le test avec le [Desktop Head Unit](https://developer.android.com/training/cars/testing/dhu) ou une voiture stationnée. Vérifier séparément le lanceur et la lecture.
+Sur un appareil de test, vérifier au démarrage à froid que **Diagnostic Android Auto** indique « OK, test audio disponible » sans modifier la date du dernier accès du véhicule. Charger un flux puis vérifier la présence de la piste et le retour du test après **Stop**. Refaire le test avec le [Desktop Head Unit](https://developer.android.com/training/cars/testing/dhu) ou une voiture stationnée. Vérifier séparément le lanceur et la lecture.
 
 ## Repères dans le code
 
@@ -78,3 +78,10 @@ Sur un appareil de test, vérifier au démarrage à froid que **Diagnostic Andro
 - [RideService et RideBrowser](../app/src/main/java/com/kododake/aabrowser/RideService.kt) gèrent le lecteur, la priorité audio, la session multimédia et la connexion des clients automobiles.
 - [VehicleVideoPolicy](../app/src/main/java/com/kododake/aabrowser/VehicleVideoPolicy.kt) lit les restrictions sur Android Automotive OS. La bibliothèque `android.car` est facultative sur téléphone.
 - [AndroidManifest.xml](../app/src/main/AndroidManifest.xml) déclare les autorisations et les services. Le nom de paquet Kotlin historique diffère de l’identifiant Android installé.
+
+
+## Comparaison des APK
+
+Dans AABrowser 3.5 et z12 Browser 1.3.0, le descripteur automobile contient `media`. L’original déclare aussi la catégorie jeu, les filtres de navigation, `CAR_LAUNCHER` et `distractionOptimized`. Ces déclarations ne correspondent pas aux fonctions du navigateur z12. La 1.4.0 conserve un service audio et réserve l’interface web au téléphone. La [documentation Android Auto](https://developer.android.com/training/cars/parked/auto) ne propose pas la catégorie navigateur sur cette plateforme.
+
+Pour distinguer les étapes, le service journalise la demande de racine et la lecture des enfants séparément. Le premier événement peut survenir sans le second. Un catalogue vide au démarrage était un problème de contenu dans la 1.3.0. Il ne suffit pas à expliquer une absence de demande de connexion.
