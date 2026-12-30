@@ -1,5 +1,11 @@
 # Historique de z12 Browser
 
+## 1.3.0 · version de test 4
+
+- Android Auto reçoit uniquement le service audio. Suppression des déclarations de lancement de l’activité web en voiture et du niveau minimal de la bibliothèque de modèles automobiles.
+- Initialisation de l’état de lecture au démarrage à froid et actualisation du catalogue au chargement et à l’arrêt du flux.
+- Diagnostic local et horodatage de la dernière demande du catalogue par Android Auto. Visibilité sur véhicule à confirmer.
+
 ## 1.2.0 · version de test 3
 
 - Ajout d’une entrée permanente AA Anything dans le menu avec vérification de la version et du certificat avant ouverture.

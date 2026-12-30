@@ -13,20 +13,20 @@ java -version
 bash gradlew :app:assembleDebug
 ```
 
-Sous Windows, utilise `gradlew.bat :app:assembleDebug`. Les réglages sont dans [app/build.gradle.kts](../app/build.gradle.kts). La version 1.2.0 produit un APK sous `app/build/outputs/apk/debug/` et une copie renommée sous `app/build/renamedApks/debug/`.
+Sous Windows, utilise `gradlew.bat :app:assembleDebug`. Les réglages sont dans [app/build.gradle.kts](../app/build.gradle.kts). La version 1.3.0 produit un APK sous `app/build/outputs/apk/debug/` et une copie renommée sous `app/build/renamedApks/debug/`.
 
 ## Vérifier l’APK
 
 Pour la copie renommée, depuis la racine du projet sous Linux ou macOS, exécute ces commandes. Adapte la variable APK pour contrôler un autre fichier.
 
 ```bash
-APK=app/build/renamedApks/debug/z12-Browser-1.2.0_debug.apk
+APK=app/build/renamedApks/debug/z12-Browser-1.3.0_debug.apk
 TOOLS="$ANDROID_HOME/build-tools/37.0.0"
 "$TOOLS/apksigner" verify --verbose --print-certs "$APK"
 "$TOOLS/aapt2" dump badging "$APK" | head -n 5
 ```
 
-Vérifie les valeurs `app.z12.browser`, `versionCode=3`, `versionName=1.2.0` et `minSdkVersion=29`. Compare le certificat à celui d’un APK de confiance. L’empreinte SHA-256 du **certificat de test** des versions 1.0.0, 1.1.0 et 1.2.0 distribuées initialement est la suivante.
+Vérifie les valeurs `app.z12.browser`, `versionCode=4`, `versionName=1.3.0` et `minSdkVersion=29`. Compare le certificat à celui d’un APK de confiance. L’empreinte SHA-256 du **certificat de test** des versions 1.0.0, 1.1.0, 1.2.0 et 1.3.0 distribuées initialement est la suivante.
 
 ```text
 16d2fd9e59a9aa7465a2ace8ea7280e64ac2f49e4664bf6b8d32ab3d5fe7068b
@@ -44,7 +44,7 @@ bash gradlew :app:connectedDebugAndroidTest
 
 La dernière commande nécessite un émulateur ou un téléphone de test autorisé. [Z12CapacityTest](../app/src/androidTest/java/com/kododake/aabrowser/Z12CapacityTest.kt) vérifie douze raccourcis, la réutilisation d’une case vide et la restauration de douze onglets avec leur index actif.
 
-Pour la version 1.2.0, la compilation debug et la signature ont été vérifiées. Les scénarios suivants restent à valider sur appareil.
+Pour la version 1.3.0, la compilation debug et la signature ont été vérifiées. Les scénarios suivants restent à valider sur appareil.
 
 | Essai | Résultat attendu |
 | --- | --- |
@@ -66,7 +66,13 @@ Pour la version 1.2.0, la compilation debug et la signature ont été vérifiée
 
 Sur appareil de test, vérifier que le bouton **Ouvrir** reste absent sous Android 14, sans application installée, avec un certificat différent ou avec une version trop ancienne. Sous Android 15 ou plus, tester le retour depuis GitHub après installation et le lancement de la version officielle sans transmission de la page courante.
 
+## Tester le service Android Auto
+
+Sur un appareil de test, vérifier au démarrage à froid que **Diagnostic Android Auto** affiche un catalogue vide sans modifier la date du dernier accès du véhicule. Charger un flux puis vérifier la présence de la piste et sa disparition après **Stop**. Refaire le test avec le [Desktop Head Unit](https://developer.android.com/training/cars/testing/dhu) ou une voiture stationnée. Vérifier séparément le lanceur et la lecture.
+
 ## Repères dans le code
+
+- [AutoProbe](../app/src/main/java/com/kododake/aabrowser/AutoProbe.kt) ouvre un client MediaBrowser local et contrôle la session et le catalogue.
 
 - [RideActivity](../app/src/main/java/com/kododake/aabrowser/RideActivity.kt) récupère la source WebView et gère la surface vidéo et les commandes vocales.
 - [RideService et RideBrowser](../app/src/main/java/com/kododake/aabrowser/RideService.kt) gèrent le lecteur, la priorité audio, la session multimédia et la connexion des clients automobiles.

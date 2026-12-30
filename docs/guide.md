@@ -1,4 +1,4 @@
-# Guide utilisateur de z12 Browser 1.2.0
+# Guide utilisateur de z12 Browser 1.3.0
 
 [Accueil](../README.md) · [Compiler le projet](developpement.md)
 
@@ -9,9 +9,27 @@ Android 10 (API 29) est le minimum déclaré. La compatibilité avec Android 10 
 1. Utilise un APK provenant d’une source de confiance. Les archives **Source code** de GitHub contiennent le projet à compiler. Pour vérifier un APK sur ordinateur, suis le [guide technique](developpement.md#vérifier-lapk).
 2. Ouvre l’APK sur le téléphone. Si nécessaire, autorise temporairement l’installation depuis l’application qui ouvre le fichier. Révoque ensuite cette autorisation.
 3. Lance **z12 Browser**. L’identifiant `app.z12.browser` permet de conserver AABrowser à côté. Les favoris des deux applications restent séparés.
-4. Pour mettre à jour une installation existante, utilise un APK signé avec la même clé. Les APK de test 1.0.0, 1.1.0 et 1.2.0 fournis ensemble ont la même signature. Une compilation personnelle peut utiliser une autre clé.
+4. Pour mettre à jour une installation existante, utilise un APK signé avec la même clé. Les APK de test 1.0.0, 1.1.0, 1.2.0 et 1.3.0 fournis ensemble ont la même signature. Une compilation personnelle peut utiliser une autre clé.
 
 > Le bouton de mise à jour intégré pointe encore vers AABrowser. Vérifie les [publications z12 Browser](https://github.com/zakibelm/Z12-browser/releases) avant toute installation.
+
+## Tester le lanceur Android Auto
+
+La liste « Renseignements sur version et autorisations » recense des paquets détectés. Elle ne garantit pas leur présence dans « Personnaliser le lanceur ». Google réserve actuellement la [catégorie navigateur](https://developer.android.com/training/cars/parked) à Android Automotive OS. Le service proposé à Android Auto par z12 est un lecteur audio.
+
+1. Véhicule stationné, installe la 1.3.0 par-dessus la 1.2.0. Conserve AABrowser pour comparer. Ouvre z12 sur ton téléphone.
+2. Pour un APK installé depuis GitHub, vérifie l’option de test **Sources inconnues** dans les paramètres développeur d’Android Auto. Si ce menu est absent, ouvre **Android Auto → Version**, puis touche dix fois **Renseignements sur version et autorisations**, confirme et ouvre **⋮ → Paramètres développeur**. Ce réglage propre à Android Auto autorise aussi les autres applications de test compatibles. Limite son utilisation à l’essai et désactive-le ensuite. [Documentation Google](https://developer.android.com/training/cars/testing#unknown-sources).
+3. Dans **Lecteur • Audio en conduite**, charge un flux HTTPS direct et vérifie le son. Reviens au menu de z12 et ouvre **Diagnostic Android Auto**. Le résultat attendu est « OK, flux disponible ».
+4. Reconnecte la voiture, puis consulte **Personnaliser le lanceur**. Si z12 est proposé, coche-le. Ouvre le lecteur depuis le véhicule à l’arrêt puis consulte à nouveau le diagnostic sur le téléphone.
+
+| Résultat | Interprétation |
+| --- | --- |
+| OK, aucun flux chargé | Le service local répond. Charge une piste pour alimenter le catalogue. |
+| OK, flux disponible, aucun accès Android Auto | La connexion locale fonctionne. Le paquet Android Auto n’a pas encore demandé la racine du catalogue depuis cette mise à jour. Cela ne permet pas de conclure à un refus précis. |
+| Date de dernier accès affichée | Android Auto a demandé la racine. Compare l’heure à celle du test. Cette requête seule ne prouve pas que l’icône est affichée. |
+| Erreur ou délai dépassé | Relance z12 et note le résultat exact, les versions Android et Android Auto ainsi que le type de connexion USB ou sans fil. |
+
+Le diagnostic conserve uniquement la date du dernier accès d’Android Auto dans les préférences locales. Un test lancé par z12 ne modifie pas cette date.
 
 ## Application compagnon AA Anything
 

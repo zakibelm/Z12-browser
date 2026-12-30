@@ -93,6 +93,9 @@ fun BrowserMenuSheet(
             androidx.compose.material3.TextButton(onClick = actions.onQrCode) {
                 androidx.compose.material3.Text("Passager • QR de la page")
             }
+            androidx.compose.material3.TextButton(onClick = actions.onAutoTest) {
+                androidx.compose.material3.Text("Diagnostic Android Auto")
+            }
             androidx.compose.material3.TextButton(onClick = actions.onCompanion) {
                 androidx.compose.material3.Text("AA Anything • 1.0.3")
             }

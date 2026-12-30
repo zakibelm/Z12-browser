@@ -12,24 +12,43 @@ import android.view.SurfaceHolder
 
 // Only session controls are exposed to the car. URLs stay in the private service.
 class RideBrowser : MediaBrowserService(), ServiceConnection {
+    private var playback: RideService? = null
+    private var bound = false
     override fun onCreate() {
         super.onCreate()
-        bindService(Intent(this, RideService::class.java), this, BIND_AUTO_CREATE)
+        bound = bindService(Intent(this, RideService::class.java), this, BIND_AUTO_CREATE)
     }
     override fun onServiceConnected(name: ComponentName, binder: IBinder) {
-        sessionToken = (binder as RideService.Local).service.session.sessionToken
+        val service = (binder as RideService.Local).service
+        playback = service
+        service.catalogChanged = { notifyChildrenChanged("root") }
+        sessionToken = service.session.sessionToken
+        notifyChildrenChanged("root")
     }
     override fun onServiceDisconnected(name: ComponentName) {}
     override fun onGetRoot(pkg: String, uid: Int, extras: Bundle?): BrowserRoot? {
         if (pkg !in listOf(packageName, "com.google.android.projection.gearhead",
                 "com.android.car.media", "com.google.android.apps.automotive.media")) return null
+        if (pkg == "com.google.android.projection.gearhead") {
+            getSharedPreferences("auto_probe", MODE_PRIVATE).edit()
+                .putLong("last_root", System.currentTimeMillis()).apply()
+        }
         return BrowserRoot("root", null)
     }
     override fun onLoadChildren(id: String, result: Result<MutableList<MediaBrowser.MediaItem>>) {
-        val item = MediaDescription.Builder().setMediaId("current").setTitle("z12 • Lecture en cours").build()
-        result.sendResult(if (id == "root") mutableListOf(MediaBrowser.MediaItem(item, MediaBrowser.MediaItem.FLAG_PLAYABLE)) else mutableListOf())
+        val items = mutableListOf<MediaBrowser.MediaItem>()
+        if (id == "root" && playback?.session?.isActive == true) {
+            val track = MediaDescription.Builder().setMediaId("current")
+                .setTitle("z12 • Flux audio").build()
+            items.add(MediaBrowser.MediaItem(track, MediaBrowser.MediaItem.FLAG_PLAYABLE))
+        }
+        result.sendResult(items)
     }
-    override fun onDestroy() { unbindService(this); super.onDestroy() }
+    override fun onDestroy() {
+        playback?.catalogChanged = null
+        if (bound) unbindService(this)
+        super.onDestroy()
+    }
 }
 
 class RideService : Service() {
@@ -48,6 +67,7 @@ class RideService : Service() {
     private var interrupted = false
     var status = "Choisis un flux HTTPS direct"
         private set
+    var catalogChanged: (() -> Unit)? = null
     var changed: (() -> Unit)? = null
     private val noisy = object : BroadcastReceiver() {
         override fun onReceive(c: Context, i: Intent) { if (i.action == AudioManager.ACTION_AUDIO_BECOMING_NOISY) pause() }
@@ -70,6 +90,8 @@ class RideService : Service() {
                 }
             }.build()
         session = MediaSession(this, "z12").apply {
+            setPlaybackState(PlaybackState.Builder()
+                .setState(PlaybackState.STATE_NONE, PlaybackState.PLAYBACK_POSITION_UNKNOWN, 0f).build())
             setMetadata(MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, "z12 Browser").build())
             setCallback(object : MediaSession.Callback() {
                 override fun onPlay() = play()
@@ -104,6 +126,7 @@ class RideService : Service() {
         clearPlayer()
         wanted = true
         session.isActive = true
+        catalogChanged?.invoke()
         update("Connexion…")
         runCatching {
             val p = MediaPlayer()
@@ -189,6 +212,7 @@ class RideService : Service() {
     fun finishStream(message: String = "Lecture arrêtée") {
         clearPlayer()
         session.isActive = false
+        catalogChanged?.invoke()
         session.setPlaybackState(PlaybackState.Builder().setState(PlaybackState.STATE_STOPPED,0,0f).build())
         status = message
         changed?.invoke()

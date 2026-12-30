@@ -143,6 +143,7 @@ class MainActivitySetup(
             onCompanion = {
                 com.kododake.aabrowser.AAAnythingLink.show(activity)
             },
+            onAutoTest = { com.kododake.aabrowser.AutoProbe.show(activity) },
             onRide = {
                 managers.uiManager.hideMenuOverlay()
                 com.kododake.aabrowser.RideActivity.open(activity, actions.getWebView())
