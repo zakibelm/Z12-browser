@@ -1,0 +1,10 @@
+<resources>
+    <string name="aa_link_unsupported">AA Anything 1.0.3 requires Android 15 or newer.</string>
+    <string name="aa_link_missing">Not installed. On your phone, open the GitHub release and select AAAnything-1.0.3.apk under Assets.</string>
+    <string name="aa_link_unknown">Unrecognized signing certificate. Launch blocked.</string>
+    <string name="aa_link_outdated">Installed version %1$s. Update to 1.0.3 or newer.</string>
+    <string name="aa_link_disabled">Version %1$s installed. Check that the app is enabled on your phone.</string>
+    <string name="aa_link_ready">Version %1$s installed. Signing certificate verified.</string>
+    <string name="aa_link_notice">Separate app from Kododake. Use only while parked. No browsing data is sent when opening the app.</string>
+    <string name="aa_link_open">Open</string>
+</resources>

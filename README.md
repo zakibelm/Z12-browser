@@ -2,7 +2,7 @@
 
 Navigateur Android basé sur WebView avec un lecteur audio séparé. Ouvre une page, récupère l’adresse d’un flux HTTPS compatible et continue à l’écouter en arrière-plan.
 
-**1.1.0 · Version de test · Android 10 minimum déclaré · GPL v3**
+**1.2.0 · Version de test · Android 10 minimum déclaré · GPL v3**
 
 [Guide utilisateur](docs/guide.md) · [Compilation et tests](docs/developpement.md) · [Historique](CHANGELOG.md) · [Licence](LICENSE)
 
@@ -15,12 +15,13 @@ Navigateur Android basé sur WebView avec un lecteur audio séparé. Ouvre une p
 2. Dans le menu, ouvre **Lecteur • Audio en conduite**. Colle l’adresse HTTPS directe d’un fichier MP3 accessible sans connexion à un compte.
 3. Appuie sur **Charger**, puis reviens à l’accueil Android. Utilise la notification multimédia pour suspendre ou arrêter la lecture.
 
-**Mises à jour** — En 1.1.0, le bouton intégré consulte encore les versions du projet AABrowser. Pour z12 Browser, vérifie les [publications de ce dépôt](https://github.com/zakibelm/Z12-browser/releases). Une publication peut ne contenir que les sources.
+**Mises à jour** — En 1.2.0, le bouton intégré consulte encore les versions du projet AABrowser. Pour z12 Browser, vérifie les [publications de ce dépôt](https://github.com/zakibelm/Z12-browser/releases). Une publication peut ne contenir que les sources.
 
 ## Que permet cette version ?
 
 | Fonction | Comportement |
 | --- | --- |
+| [AA Anything](docs/guide.md#application-compagnon-aa-anything) | Depuis le menu, vérifie la version installée et ouvre l’application compagnon de Kododake sur Android 15 ou plus. Installation séparée. |
 | Accueil et onglets | Les raccourcis et les onglets n’ont plus de plafond fixe. La mémoire disponible reste une limite. |
 | Audio | Le lecteur Android prend en charge les flux directs compatibles. Les lecteurs web protégés peuvent empêcher le transfert. |
 | Voix | Le bouton **Voix** lance la reconnaissance en français pour la lecture, la pause, l’arrêt et le mode audio seul. |

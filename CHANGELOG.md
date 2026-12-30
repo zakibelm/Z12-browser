@@ -1,5 +1,11 @@
 # Historique de z12 Browser
 
+## 1.2.0 · version de test 3
+
+- Ajout d’une entrée permanente AA Anything dans le menu avec vérification de la version et du certificat avant ouverture.
+- Liens de l’accueil et des paramètres dirigés vers la publication officielle 1.0.3.
+- Installation séparée et facultative sur Android 15 ou plus. Aucun APK tiers embarqué.
+
 ## 1.1.0 · version de test 2
 
 - Lecteur de flux HTTPS directs en arrière-plan avec notification et commandes vocales en français.

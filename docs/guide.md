@@ -1,4 +1,4 @@
-# Guide utilisateur de z12 Browser 1.1.0
+# Guide utilisateur de z12 Browser 1.2.0
 
 [Accueil](../README.md) · [Compiler le projet](developpement.md)
 
@@ -9,9 +9,20 @@ Android 10 (API 29) est le minimum déclaré. La compatibilité avec Android 10 
 1. Utilise un APK provenant d’une source de confiance. Les archives **Source code** de GitHub contiennent le projet à compiler. Pour vérifier un APK sur ordinateur, suis le [guide technique](developpement.md#vérifier-lapk).
 2. Ouvre l’APK sur le téléphone. Si nécessaire, autorise temporairement l’installation depuis l’application qui ouvre le fichier. Révoque ensuite cette autorisation.
 3. Lance **z12 Browser**. L’identifiant `app.z12.browser` permet de conserver AABrowser à côté. Les favoris des deux applications restent séparés.
-4. Pour mettre à jour une installation existante, utilise un APK signé avec la même clé. Les APK de test 1.0.0 et 1.1.0 fournis ensemble ont la même signature. Une compilation personnelle peut utiliser une autre clé.
+4. Pour mettre à jour une installation existante, utilise un APK signé avec la même clé. Les APK de test 1.0.0, 1.1.0 et 1.2.0 fournis ensemble ont la même signature. Une compilation personnelle peut utiliser une autre clé.
 
 > Le bouton de mise à jour intégré pointe encore vers AABrowser. Vérifie les [publications z12 Browser](https://github.com/zakibelm/Z12-browser/releases) avant toute installation.
+
+## Application compagnon AA Anything
+
+AA Anything est une application propriétaire de Kododake soumise à [ses propres conditions](https://aaanything.kododake.com/terms.html). Elle nécessite Android 15 ou plus. z12 Browser reste utilisable indépendamment sur les versions Android prises en charge.
+
+1. Sur le téléphone, véhicule stationné, ouvre le menu de z12 Browser et choisis **AA Anything • 1.0.3**.
+2. Si l’application manque, touche **GitHub • 1.0.3**. Dans la [publication officielle](https://github.com/kododake/AAAnything/releases/tag/v1.0.3), ouvre **Assets** et sélectionne **AAAnything-1.0.3.apk**. Vérifie les conditions et les autorisations avant de choisir de l’installer.
+3. Reviens dans z12 Browser et ouvre de nouveau le menu **AA Anything • 1.0.3**. Une fois le certificat vérifié, touche **Ouvrir**. Si une version plus récente est reconnue, conserve-la.
+4. Si le certificat est inconnu, le lancement depuis z12 reste bloqué. Vérifie la provenance du fichier. Si l’application est désactivée, consulte les paramètres Android.
+
+Le bouton ouvre l’écran principal d’AA Anything. Les deux applications restent séparées. z12 ne transmet ni l’adresse en cours ni les cookies, n’installe aucun paquet automatiquement et ne modifie aucune application tierce. La disponibilité de la projection dépend du véhicule et d’Android Auto.
 
 ## Écouter en arrière-plan
 

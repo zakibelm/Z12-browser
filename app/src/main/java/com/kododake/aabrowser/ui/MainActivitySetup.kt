@@ -140,6 +140,9 @@ class MainActivitySetup(
             onBookmarks = {
                 managers.overlayCoordinator.openBookmarks(fromMenu = true)
             },
+            onCompanion = {
+                com.kododake.aabrowser.AAAnythingLink.show(activity)
+            },
             onRide = {
                 managers.uiManager.hideMenuOverlay()
                 com.kododake.aabrowser.RideActivity.open(activity, actions.getWebView())
