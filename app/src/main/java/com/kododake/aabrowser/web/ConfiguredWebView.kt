@@ -210,11 +210,15 @@ fun configureWebView(
 }
 
 fun WebView.updateDesktopMode(enable: Boolean, profile: UserAgentProfile) {
+    if (UserAgentManager.isBrowserIdentityApplied(this, profile, enable) &&
+        settings.useWideViewPort == enable && settings.loadWithOverviewMode == enable) return
     UserAgentManager.applyBrowserIdentity(this, profile, enable)
     reload()
 }
 
 fun WebView.updateUserAgentProfile(profile: UserAgentProfile, desktop: Boolean) {
+    if (UserAgentManager.isBrowserIdentityApplied(this, profile, desktop) &&
+        settings.useWideViewPort == desktop && settings.loadWithOverviewMode == desktop) return
     UserAgentManager.applyBrowserIdentity(this, profile, desktop)
     reload()
 }

@@ -1,5 +1,17 @@
 # Historique de z12 Browser
 
+## 1.5.0-test · version de test 6
+
+- Restaure l'entrée d'activité `CAR_LAUNCHER` et la catégorie d'application de l'amont pour un essai de lancement en stationnement. L'acceptation finale reste celle de l'hôte Android Auto.
+- Réserve « Z12 Browser Test » au lancement du navigateur ; le service audio reste privé au téléphone et n'est plus publié comme entrée concurrente dans Android Auto.
+- Android 15 minimum pour cette variante, conformément à la base AABrowser 3.5.
+- Identifiant de test `app.z12.browser.preview`, installable à côté de la 1.4.0 sans en supprimer les données. Les données ne sont pas migrées automatiquement.
+- Ne recharge plus la WebView lors d'un retour dans l'activité si son identité et son mode d'affichage n'ont pas changé.
+- Ajoute ChatGPT aux favoris initiaux ; aucun compte ni historique n'est transféré depuis l'application ChatGPT.
+- Ajoute des dates locales de reprise de l'activité et d'observation d'un écran externe. Elles ne prouvent pas à elles seules la connexion à Android Auto.
+- Corrige les liens de mise à jour vers le dépôt Z12 ; délais réseau et fermeture de connexion.
+- Conserve le cycle de pause/reprise et n'ajoute pas de déclaration `distractionOptimized` ni de fausse fonction de navigation routière.
+
 ## 1.4.0 · version de test 5
 
 - Piste de test locale de deux secondes quand aucun flux n’est chargé. Lecture uniquement sur sélection.

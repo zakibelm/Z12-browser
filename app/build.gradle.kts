@@ -18,11 +18,11 @@ android {
     buildToolsVersion = "37.0.0"
 
     defaultConfig {
-        applicationId = "app.z12.browser"
-        minSdk = 29
+        applicationId = "app.z12.browser.preview"
+        minSdk = 35
         targetSdk = 37
-        versionCode = 5
-        versionName = "1.4.0"
+        versionCode = 6
+        versionName = "1.5.0-test"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

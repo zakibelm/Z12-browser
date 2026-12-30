@@ -1,3 +1,5 @@
+> Documentation historique de la 1.4.0. Pour la variante 1.5.0-test, consulter [les instructions actuelles](../INSTALLATION_1.5.0_TEST.md).
+
 # Développement et validation
 
 [Accueil](../README.md) · [Guide utilisateur](guide.md)

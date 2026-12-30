@@ -89,7 +89,7 @@ class MainActivity : AppCompatActivity(), MainActivityCallbackFactory.CallbackHo
 
     private var shouldForceSessionRestore: Boolean = false
 
-    var latestReleaseUrl: String = "https://github.com/kododake/AABrowser/releases"
+    var latestReleaseUrl: String = "https://github.com/zakibelm/Z12-browser/releases"
         private set
 
     private val pickStartPageBackgroundLauncher = registerForActivityResult(
@@ -135,6 +135,7 @@ class MainActivity : AppCompatActivity(), MainActivityCallbackFactory.CallbackHo
 
     override fun onResume() {
         super.onResume()
+        BrowserLaunchProbe.record(this)
         webView?.onResume()
         managers.themeManager.applyMenuHeaderColors()
         managers.bookmarkManager.refreshBookmarks()

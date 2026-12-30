@@ -12,6 +12,11 @@ import java.text.DateFormat
 import java.util.Date
 
 internal object AutoProbe {
+    private fun browserTime(context: Context, key: String): String {
+        val value = BrowserLaunchProbe.preferences(context).getLong(key, 0L)
+        return if (value == 0L) "—" else DateFormat.getDateTimeInstance().format(Date(value))
+    }
+
     fun show(activity: Activity) {
         val handler = Handler(Looper.getMainLooper())
         val dialog = MaterialAlertDialogBuilder(activity)
@@ -31,15 +36,20 @@ internal object AutoProbe {
             dialog.setMessage("""
                 z12 ${BuildConfig.VERSION_NAME} • Android ${android.os.Build.VERSION.RELEASE}
 
-                Test local — $status
+                Test audio local — $status
 
-                Dernières demandes depuis la 1.4.0
+                Navigateur — entrée distincte « Z12 Browser Test »
+                Dernière reprise — ${browserTime(activity, "last_resume")}
+                Dernier écran externe observé — ${browserTime(activity, "last_external_resume")}
+                Un écran externe ne prouve pas à lui seul une connexion Android Auto.
+
+                Service audio local uniquement — non publié dans Android Auto
                 Android Auto • Connexion — ${time("auto")}
                 Android Auto • Catalogue — ${time("catalog")}
                 Autre client auto autorisé — ${time("other")}
                 Client inconnu refusé — ${time("rejected")}
 
-                Un tiret indique qu’aucune demande n’a été enregistrée. Un refus peut venir d’une autre application. Vérifie ces dates après connexion à la voiture.
+                Un tiret indique qu’aucune demande audio n’a été enregistrée. C’est attendu pour Android Auto : ce service reste privé dans cette variante. Un test audio OK ne prouve pas l’affichage du navigateur.
             """.trimIndent())
         }
         browser = MediaBrowser(activity, ComponentName(activity, RideBrowser::class.java),

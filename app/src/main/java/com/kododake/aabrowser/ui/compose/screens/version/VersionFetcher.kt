@@ -30,13 +30,16 @@ object VersionFetcher {
         onError: () -> Unit
     ) {
         Thread {
+            var conn: HttpURLConnection? = null
             try {
-                val url = URL("https://api.github.com/repos/kododake/AABrowser/releases/latest")
-                val conn = url.openConnection() as HttpURLConnection
-                conn.setRequestProperty("Accept", "application/vnd.github.v3+json")
+                val url = URL("https://api.github.com/repos/zakibelm/Z12-browser/releases/latest")
+                val connection = (url.openConnection() as HttpURLConnection).also { conn = it }
+                connection.connectTimeout = 10_000
+                connection.readTimeout = 10_000
+                connection.setRequestProperty("Accept", "application/vnd.github.v3+json")
 
-                if (conn.responseCode == 200) {
-                    val response = conn.inputStream.bufferedReader().use { it.readText() }
+                if (connection.responseCode == 200) {
+                    val response = connection.inputStream.bufferedReader().use { it.readText() }
                     val json = JSONObject(response)
                     val latestUrl = json.getString("html_url")
                     val tag = json.getString("tag_name")
@@ -49,6 +52,8 @@ object VersionFetcher {
                 }
             } catch (_: Exception) {
                 activity.runOnUiThread { onError() }
+            } finally {
+                conn?.disconnect()
             }
         }.start()
     }

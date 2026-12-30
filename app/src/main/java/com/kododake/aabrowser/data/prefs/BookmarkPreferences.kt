@@ -34,6 +34,7 @@ object BookmarkPreferences {
     val DEFAULT_BOOKMARK_ENTRIES = listOf(
         BookmarkEntry("https://www.google.com", "Google"),
         BookmarkEntry("https://youtube.com", "YouTube"),
+        BookmarkEntry("https://chatgpt.com", "ChatGPT"),
         BookmarkEntry("https://duckduckgo.com", "DuckDuckGo"),
         BookmarkEntry("https://keepandroidopen.org", "Keep Android Open"),
         BookmarkEntry(GAME_BOOKMARK_URL, "Kododake Games")

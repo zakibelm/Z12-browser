@@ -2,7 +2,9 @@
 
 Navigateur Android basé sur WebView avec un lecteur audio séparé. Ouvre une page, récupère l’adresse d’un flux HTTPS compatible et continue à l’écouter en arrière-plan.
 
-**1.4.0 · Version de test · Android 10 minimum déclaré · GPL v3**
+**1.5.0-test · Android 15 minimum · Variante de test séparée · GPL v3**
+
+[Installation de cette version et limites](INSTALLATION_1.5.0_TEST.md)
 
 [Guide utilisateur](docs/guide.md) · [Compilation et tests](docs/developpement.md) · [Historique](CHANGELOG.md) · [Licence](LICENSE)
 
@@ -11,15 +13,13 @@ Navigateur Android basé sur WebView avec un lecteur audio séparé. Ouvre une p
 
 ## Android Auto sur téléphone
 
-La version 1.4.0 présente uniquement le service audio à Android Auto. Le navigateur et le lecteur vidéo restent sur le téléphone. Sans flux chargé, le catalogue propose deux bips de test hors ligne. Le menu **Diagnostic Android Auto** permet de tester le service et de vérifier si Android Auto a demandé le catalogue. [Tester le lanceur et interpréter les résultats](docs/guide.md#tester-le-lanceur-android-auto).
+Cette variante restaure l’entrée de lancement de l’activité du navigateur pour un essai en stationnement, en reprenant les déclarations pertinentes d’AABrowser. Cherche **Z12 Browser Test** dans le lanceur. Le service audio reste privé au téléphone et ne concurrence plus cette entrée dans Android Auto. La compilation ne démontre pas l’acceptation de cette variante par le système du véhicule.
 
 ## Installer et essayer
 
-1. Si tu disposes de l’APK de test, [vérifie son origine et installe-le](docs/guide.md#installation). Tu peux aussi [compiler le projet](docs/developpement.md#compiler).
-2. Dans le menu, ouvre **Lecteur • Audio en conduite**. Colle l’adresse HTTPS directe d’un fichier MP3 accessible sans connexion à un compte.
-3. Appuie sur **Charger**, puis reviens à l’accueil Android. Utilise la notification multimédia pour suspendre ou arrêter la lecture.
+Consulte [INSTALLATION_1.5.0_TEST.md](INSTALLATION_1.5.0_TEST.md). La variante `app.z12.browser.preview` s’installe à côté de la 1.4.0 ; aucune désinstallation ni migration automatique des données.
 
-**Mises à jour** — En 1.4.0, le bouton intégré consulte encore les versions du projet AABrowser. Pour z12 Browser, vérifie les [publications de ce dépôt](https://github.com/zakibelm/Z12-browser/releases). Une publication peut ne contenir que les sources.
+**Mises à jour** — Les liens consultent désormais les publications du dépôt Z12. L’APK de cette variante est livré séparément et ne doit pas être remplacé par un APK plus ancien du dépôt.
 
 ## Que permet cette version ?
 
