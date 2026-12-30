@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — Kododake tarafından</string>
+    <string name="app_credit">z12 Browser · AABrowser — Kododake tarafından</string>
     <string name="menu_close">Kapat</string>
     <string name="menu_address_label">Adres veya arama</string>
     <string name="secure_connection">Güvenli bağlantı</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Sol üst</string>
     <string name="settings_quick_action_button_position_top_right">Sağ üst</string>
     <string name="settings_start_page">Başlangıç sayfası</string>
-    <string name="settings_start_page_count">%1$d/%2$d hızlı bağlantı yapılandırıldı</string>
+    <string name="settings_start_page_count">%1$d hızlı bağlantı yapılandırıldı</string>
     <string name="settings_start_page_background_default">Arka plan: varsayılan gradyan</string>
     <string name="settings_start_page_background_custom">Arka plan: özel resim seçildi</string>
     <string name="settings_start_page_choose_background">Arka plan seç</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Başlangıç Sayfası</string>
     <string name="tab_manager_blank_subtitle">Yeni bir sekme hazır.</string>
     <string name="tab_manager_close">Sekmeyi kapat</string>
-    <string name="tab_manager_max_tabs">En fazla %1$d sekme açık tutabilirsiniz.</string>
     <string name="home_page_set">Ana sayfa güncellendi</string>
     <string name="home_page_cleared">Ana sayfa temizlendi</string>
     <string name="home_page_unavailable">Önce bir web sitesi açın.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Tam konuma yükselt</string>
     <string name="location_upgrade_btn_approximate">Yaklaşık konumu koru</string>
     <string name="ssl_error_title">Güvenlik Uyarısı</string>
-    <string name="ssl_error_message">AABrowser bu web sitesinin (%1$s) güvenlik sertifikasında bir sorun tespit etti.\n\nBu bağlantı güvenli değil ve birileri verilerinizi ele geçirmeye çalışıyor olabilir.</string>
+    <string name="ssl_error_message">z12 Browser bu web sitesinin (%1$s) güvenlik sertifikasında bir sorun tespit etti.\n\nBu bağlantı güvenli değil ve birileri verilerinizi ele geçirmeye çalışıyor olabilir.</string>
     <string name="ssl_error_reason_prefix">Neden:</string>
     <string name="ssl_error_expired">Sertifikanın süresi dolmuş.</string>
     <string name="ssl_error_idmismatch">Sertifika ana bilgisayar adı web sitesi adresiyle eşleşmiyor.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Başlangıç sayfasında tanıtım kartını göster</string>
     <string name="settings_start_page_about_aa_anything">AA Anything Hakkında</string>
     <string name="settings_start_page_about_aa_anything_desc">Telefon üzerinden son sürümü aç</string>
-    <string name="local_network_permission_permanently_denied_hint">Yerel ağ erişimi engellendi. Lütfen Android Ayarlar &gt; Uygulamalar &gt; AABrowser &gt; İzinler bölümünden yakındaki cihazlar iznini verin.</string>
+    <string name="local_network_permission_permanently_denied_hint">Yerel ağ erişimi engellendi. Lütfen Android Ayarlar &gt; Uygulamalar &gt; z12 Browser &gt; İzinler bölümünden yakındaki cihazlar iznini verin.</string>
 </resources>

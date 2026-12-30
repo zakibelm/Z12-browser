@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — โดย Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — โดย Kododake</string>
     <string name="menu_close">ปิด</string>
     <string name="menu_address_label">ที่อยู่หรือการค้นหา</string>
     <string name="secure_connection">การเชื่อมต่อปลอดภัย</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">บนซ้าย</string>
     <string name="settings_quick_action_button_position_top_right">บนขวา</string>
     <string name="settings_start_page">หน้าเริ่มต้น</string>
-    <string name="settings_start_page_count">กำหนดค่าลิงก์ด่วนแล้ว %1$d/%2$d</string>
+    <string name="settings_start_page_count">กำหนดค่าลิงก์ด่วนแล้ว %1$d</string>
     <string name="settings_start_page_background_default">พื้นหลัง: การไล่ระดับสีเริ่มต้น</string>
     <string name="settings_start_page_background_custom">พื้นหลัง: เลือกรูปภาพที่กำหนดเองแล้ว</string>
     <string name="settings_start_page_choose_background">เลือกพื้นหลัง</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">หน้าเริ่มต้น</string>
     <string name="tab_manager_blank_subtitle">แท็บใหม่พร้อมใช้งานแล้ว</string>
     <string name="tab_manager_close">ปิดแท็บ</string>
-    <string name="tab_manager_max_tabs">คุณสามารถเปิดแท็บค้างไว้ได้สูงสุด %1$d แท็บ</string>
     <string name="home_page_set">อัปเดตหน้าหลักแล้ว</string>
     <string name="home_page_cleared">ล้างหน้าหลักแล้ว</string>
     <string name="home_page_unavailable">เปิดเว็บไซต์ก่อน</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">อัปเกรดเป็นแม่นยำ</string>
     <string name="location_upgrade_btn_approximate">คงค่าโดยประมาณ</string>
     <string name="ssl_error_title">คำเตือนความปลอดภัย</string>
-    <string name="ssl_error_message">AABrowser ตรวจพบปัญหากับใบรับรองความปลอดภัยของเว็บไซต์นี้ (%1$s)\n\nการเชื่อมต่อนี้ไม่ปลอดภัย และอาจมีคนพยายามดักจับข้อมูลของคุณ</string>
+    <string name="ssl_error_message">z12 Browser ตรวจพบปัญหากับใบรับรองความปลอดภัยของเว็บไซต์นี้ (%1$s)\n\nการเชื่อมต่อนี้ไม่ปลอดภัย และอาจมีคนพยายามดักจับข้อมูลของคุณ</string>
     <string name="ssl_error_reason_prefix">สาเหตุ:</string>
     <string name="ssl_error_expired">ใบรับรองหมดอายุแล้ว</string>
     <string name="ssl_error_idmismatch">ชื่อโฮสต์ของใบรับรองไม่ตรงกับที่อยู่เว็บไซต์</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">แสดงการ์ดแนะนำบนหน้าเริ่มต้น</string>
     <string name="settings_start_page_about_aa_anything">เกี่ยวกับ AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">เปิดรุ่นล่าสุดบนมือถือ</string>
-    <string name="local_network_permission_permanently_denied_hint">การเข้าถึงเครือข่ายท้องถิ่นถูกบล็อก โปรดอนุญาตสิทธิ์อุปกรณ์ใกล้เคียงในการตั้งค่า Android &gt; แอป &gt; AABrowser &gt; การอนุญาต</string>
+    <string name="local_network_permission_permanently_denied_hint">การเข้าถึงเครือข่ายท้องถิ่นถูกบล็อก โปรดอนุญาตสิทธิ์อุปกรณ์ใกล้เคียงในการตั้งค่า Android &gt; แอป &gt; z12 Browser &gt; การอนุญาต</string>
 </resources>

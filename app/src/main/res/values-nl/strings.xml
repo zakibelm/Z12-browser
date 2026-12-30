@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — door Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — door Kododake</string>
     <string name="menu_close">Sluiten</string>
     <string name="menu_address_label">Adres of zoeken</string>
     <string name="secure_connection">Beveiligde verbinding</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Linksboven</string>
     <string name="settings_quick_action_button_position_top_right">Rechtsboven</string>
     <string name="settings_start_page">Beginpagina</string>
-    <string name="settings_start_page_count">%1$d/%2$d snelle links geconfigureerd</string>
+    <string name="settings_start_page_count">%1$d snelle links geconfigureerd</string>
     <string name="settings_start_page_background_default">Achtergrond: standaardverloop</string>
     <string name="settings_start_page_background_custom">Achtergrond: eigen afbeelding geselecteerd</string>
     <string name="settings_start_page_choose_background">Achtergrond kiezen</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Beginpagina</string>
     <string name="tab_manager_blank_subtitle">Een nieuw tabblad is klaar.</string>
     <string name="tab_manager_close">Tabblad sluiten</string>
-    <string name="tab_manager_max_tabs">Je kunt maximaal %1$d tabbladen geopend houden.</string>
     <string name="home_page_set">Startpagina bijgewerkt</string>
     <string name="home_page_cleared">Startpagina gewist</string>
     <string name="home_page_unavailable">Open eerst een website.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Upgraden naar exact</string>
     <string name="location_upgrade_btn_approximate">Geschat behouden</string>
     <string name="ssl_error_title">Beveiligingswaarschuwing</string>
-    <string name="ssl_error_message">AABrowser heeft een probleem gedetecteerd met het beveiligingscertificaat van deze website (%1$s).\n\nDeze verbinding is niet veilig en iemand probeert mogelijk je gegevens te onderscheppen.</string>
+    <string name="ssl_error_message">z12 Browser heeft een probleem gedetecteerd met het beveiligingscertificaat van deze website (%1$s).\n\nDeze verbinding is niet veilig en iemand probeert mogelijk je gegevens te onderscheppen.</string>
     <string name="ssl_error_reason_prefix">Reden:</string>
     <string name="ssl_error_expired">Het certificaat is verlopen.</string>
     <string name="ssl_error_idmismatch">De hostnaam van het certificaat komt niet overeen met het websiteadres.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Introductiekaart weergeven op beginpagina</string>
     <string name="settings_start_page_about_aa_anything">Over AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Nieuwste release openen op telefoon</string>
-    <string name="local_network_permission_permanently_denied_hint">Toegang tot het lokale netwerk is geblokkeerd. Sta toegang tot apparaten in de buurt toe via Android-instellingen &gt; Apps &gt; AABrowser &gt; Machtigingen.</string>
+    <string name="local_network_permission_permanently_denied_hint">Toegang tot het lokale netwerk is geblokkeerd. Sta toegang tot apparaten in de buurt toe via Android-instellingen &gt; Apps &gt; z12 Browser &gt; Machtigingen.</string>
 </resources>

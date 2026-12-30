@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — oleh Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — oleh Kododake</string>
     <string name="menu_close">Tutup</string>
     <string name="menu_address_label">Alamat atau carian</string>
     <string name="secure_connection">Sambungan selamat</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Atas kiri</string>
     <string name="settings_quick_action_button_position_top_right">Atas kanan</string>
     <string name="settings_start_page">Halaman mula</string>
-    <string name="settings_start_page_count">%1$d/%2$d pautan pantas dikonfigurasikan</string>
+    <string name="settings_start_page_count">%1$d pautan pantas dikonfigurasikan</string>
     <string name="settings_start_page_background_default">Latar belakang: kecerunan lalai</string>
     <string name="settings_start_page_background_custom">Latar belakang: imej tersuai dipilih</string>
     <string name="settings_start_page_choose_background">Pilih latar belakang</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Halaman Mula</string>
     <string name="tab_manager_blank_subtitle">Tab baharu sudah sedia.</string>
     <string name="tab_manager_close">Tutup tab</string>
-    <string name="tab_manager_max_tabs">Anda boleh membuka sehingga %1$d tab.</string>
     <string name="home_page_set">Halaman utama dikemas kini</string>
     <string name="home_page_cleared">Halaman utama dikosongkan</string>
     <string name="home_page_unavailable">Buka tapak web dahulu.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Naik taraf kepada tepat</string>
     <string name="location_upgrade_btn_approximate">Kekalkan anggaran</string>
     <string name="ssl_error_title">Amaran Keselamatan</string>
-    <string name="ssl_error_message">AABrowser mengesan masalah dengan sijil keselamatan tapak web ini (%1$s).\n\nSambungan ini tidak selamat, dan seseorang mungkin cuba memintas data anda.</string>
+    <string name="ssl_error_message">z12 Browser mengesan masalah dengan sijil keselamatan tapak web ini (%1$s).\n\nSambungan ini tidak selamat, dan seseorang mungkin cuba memintas data anda.</string>
     <string name="ssl_error_reason_prefix">Sebab:</string>
     <string name="ssl_error_expired">Sijil telah tamat tempoh.</string>
     <string name="ssl_error_idmismatch">Nama hos sijil tidak sepadan dengan alamat tapak web.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Paparkan kad pengenalan pada halaman mula</string>
     <string name="settings_start_page_about_aa_anything">Perihal AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Buka keluaran terkini pada telefon</string>
-    <string name="local_network_permission_permanently_denied_hint">Akses rangkaian setempat disekat. Sila benarkan kebenaran Peranti berdekatan di Tetapan Android &gt; Aplikasi &gt; AABrowser &gt; Kebenaran.</string>
+    <string name="local_network_permission_permanently_denied_hint">Akses rangkaian setempat disekat. Sila benarkan kebenaran Peranti berdekatan di Tetapan Android &gt; Aplikasi &gt; z12 Browser &gt; Kebenaran.</string>
 </resources>

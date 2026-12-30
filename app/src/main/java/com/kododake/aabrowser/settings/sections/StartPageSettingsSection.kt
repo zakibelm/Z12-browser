@@ -78,7 +78,6 @@ object StartPageSettingsSection {
                 text = context.getString(
                     R.string.settings_start_page_count,
                     startPageCount,
-                    BrowserPreferences.MAX_START_PAGE_SITES
                 )
                 setTextAppearance(com.google.android.material.R.style.TextAppearance_Material3_BodyMedium)
                 setTextColor(builder.onSurfaceVariantColor)

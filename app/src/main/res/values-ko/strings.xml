@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — Kododake 제작</string>
+    <string name="app_credit">z12 Browser · AABrowser — Kododake 제작</string>
     <string name="menu_close">닫기</string>
     <string name="menu_address_label">주소 또는 검색</string>
     <string name="secure_connection">보안 연결</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">왼쪽 위</string>
     <string name="settings_quick_action_button_position_top_right">오른쪽 위</string>
     <string name="settings_start_page">시작 페이지</string>
-    <string name="settings_start_page_count">%1$d/%2$d 빠른 링크 설정됨</string>
+    <string name="settings_start_page_count">%1$d 빠른 링크 설정됨</string>
     <string name="settings_start_page_background_default">배경: 기본 그라데이션</string>
     <string name="settings_start_page_background_custom">배경: 사용자 지정 이미지 선택됨</string>
     <string name="settings_start_page_choose_background">배경 선택</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">시작 페이지</string>
     <string name="tab_manager_blank_subtitle">새 탭이 준비되었습니다.</string>
     <string name="tab_manager_close">탭 닫기</string>
-    <string name="tab_manager_max_tabs">최대 %1$d개의 탭을 열어 둘 수 있습니다.</string>
     <string name="home_page_set">홈페이지가 업데이트됨</string>
     <string name="home_page_cleared">홈페이지가 지워짐</string>
     <string name="home_page_unavailable">먼저 웹사이트를 여세요.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">정확한 위치로 업그레이드</string>
     <string name="location_upgrade_btn_approximate">대략적인 위치 유지</string>
     <string name="ssl_error_title">보안 경고</string>
-    <string name="ssl_error_message">AABrowser가 이 웹사이트(%1$s)의 보안 인증서에서 문제를 감지했습니다.\n\n이 연결은 안전하지 않으며 누군가 데이터를 가로채려고 할 수 있습니다.</string>
+    <string name="ssl_error_message">z12 Browser가 이 웹사이트(%1$s)의 보안 인증서에서 문제를 감지했습니다.\n\n이 연결은 안전하지 않으며 누군가 데이터를 가로채려고 할 수 있습니다.</string>
     <string name="ssl_error_reason_prefix">사유:</string>
     <string name="ssl_error_expired">인증서가 만료되었습니다.</string>
     <string name="ssl_error_idmismatch">인증서 호스트 이름이 웹사이트 주소와 일치하지 않습니다.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">시작 페이지에 소개 카드 표시</string>
     <string name="settings_start_page_about_aa_anything">AA Anything 정보</string>
     <string name="settings_start_page_about_aa_anything_desc">휴대폰에서 최신 릴리스 열기</string>
-    <string name="local_network_permission_permanently_denied_hint">로컬 네트워크 액세스가 차단되었습니다. Android 설정 &gt; 앱 &gt; AABrowser &gt; 권한에서 근처 기기 권한을 허용해 주세요.</string>
+    <string name="local_network_permission_permanently_denied_hint">로컬 네트워크 액세스가 차단되었습니다. Android 설정 &gt; 앱 &gt; z12 Browser &gt; 권한에서 근처 기기 권한을 허용해 주세요.</string>
 </resources>

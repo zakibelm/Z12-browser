@@ -25,7 +25,6 @@ import org.json.JSONObject
 
 object BookmarkPreferences {
     const val PREFS_NAME = "browser_prefs"
-    const val MAX_START_PAGE_SITES = StartPagePreferences.MAX_START_PAGE_SITES
 
     private const val KEY_BOOKMARKS = "bookmarks"
     private const val KEY_GAME_BOOKMARK_MIGRATED = "migrated_game_bookmark_v1"
@@ -99,7 +98,7 @@ object BookmarkPreferences {
         val alreadyPinned = slots.any { it.trimEnd('/').equals(targetClean, ignoreCase = true) }
         if (!alreadyPinned) {
             val emptySlotIndex = slots.indexOfFirst { it.isBlank() }
-            if (emptySlotIndex in 0 until MAX_START_PAGE_SITES) {
+            if (emptySlotIndex in slots.indices) {
                 slots[emptySlotIndex] = gameUrl
                 StartPagePreferences.persistStartPageSlots(context, slots)
             }

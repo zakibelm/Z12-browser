@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — Kododake-ի կողմից</string>
+    <string name="app_credit">z12 Browser · AABrowser — Kododake-ի կողմից</string>
     <string name="menu_close">Փակել</string>
     <string name="menu_address_label">Հասցե կամ որոնում</string>
     <string name="secure_connection">Անվտանգ կապ</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Վերև ձախ</string>
     <string name="settings_quick_action_button_position_top_right">Վերև աջ</string>
     <string name="settings_start_page">Մեկնարկային էջ</string>
-    <string name="settings_start_page_count">Կարգավորված է %1$d/%2$d արագ հղում</string>
+    <string name="settings_start_page_count">Կարգավորված է %1$d արագ հղում</string>
     <string name="settings_start_page_background_default">Ֆոն՝ լռելյայն գրադիենտ</string>
     <string name="settings_start_page_background_custom">Ֆոն՝ ընտրված է հատուկ պատկեր</string>
     <string name="settings_start_page_choose_background">Ընտրել ֆոն</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Մեկնարկային էջ</string>
     <string name="tab_manager_blank_subtitle">Նոր ներդիրը պատրաստ է։</string>
     <string name="tab_manager_close">Փակել ներդիրը</string>
-    <string name="tab_manager_max_tabs">Կարող եք բաց պահել մինչև %1$d ներդիր։</string>
     <string name="home_page_set">Գլխավոր էջը թարմացվեց</string>
     <string name="home_page_cleared">Գլխավոր էջը մաքրվեց</string>
     <string name="home_page_unavailable">Նախ բացեք որևէ կայք։</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Անցնել ճշգրիտի</string>
     <string name="location_upgrade_btn_approximate">Պահել մոտավորը</string>
     <string name="ssl_error_title">Անվտանգության նախազգուշացում</string>
-    <string name="ssl_error_message">AABrowser-ը խնդիր է հայտնաբերել այս կայքի (%1$s) անվտանգության վկայագրում։\n\nԱյս կապն անվտանգ չէ, և ինչ-որ մեկը կարող է փորձել որսալ ձեր տվյալները։</string>
+    <string name="ssl_error_message">z12 Browser-ը խնդիր է հայտնաբերել այս կայքի (%1$s) անվտանգության վկայագրում։\n\nԱյս կապն անվտանգ չէ, և ինչ-որ մեկը կարող է փորձել որսալ ձեր տվյալները։</string>
     <string name="ssl_error_reason_prefix">Պատճառը՝</string>
     <string name="ssl_error_expired">Վկայագրի ժամկետը լրացել է։</string>
     <string name="ssl_error_idmismatch">Վկայագրի հոսթի անունը չի համապատասխանում կայքի հասցեին։</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Ցուցադրել ներածական քարտը մեկնարկային էջում</string>
     <string name="settings_start_page_about_aa_anything">AA Anything-ի մասին</string>
     <string name="settings_start_page_about_aa_anything_desc">Բացել վերջին թողարկումը հեռախոսում</string>
-    <string name="local_network_permission_permanently_denied_hint">Տեղական ցանցի հասանելիությունն արգելափակված է։ Խնդրում ենք թույլատրել մոտակա սարքերի թույլտվությունը Android Կարգավորումներ &gt; Հավելվածներ &gt; AABrowser &gt; Թույլտվություններ բաժնում։</string>
+    <string name="local_network_permission_permanently_denied_hint">Տեղական ցանցի հասանելիությունն արգելափակված է։ Խնդրում ենք թույլատրել մոտակա սարքերի թույլտվությունը Android Կարգավորումներ &gt; Հավելվածներ &gt; z12 Browser &gt; Թույլտվություններ բաժնում։</string>
 </resources>

@@ -42,7 +42,7 @@ object StartPageSlotPickerDialog {
             existingSlot >= 0 -> existingSlot
             else -> slots.indexOfFirst { it.isNullOrBlank() }.takeIf { it >= 0 } ?: 0
         }
-        val slotLabels = Array(BrowserPreferences.MAX_START_PAGE_SITES) { index ->
+        val slotLabels = Array(slots.size) { index ->
             val slotUrl = slots.getOrNull(index)
             val summary = if (slotUrl.isNullOrBlank()) {
                 activity.getString(R.string.start_page_slot_empty_title)

@@ -140,6 +140,10 @@ class MainActivitySetup(
             onBookmarks = {
                 managers.overlayCoordinator.openBookmarks(fromMenu = true)
             },
+            onRide = {
+                managers.uiManager.hideMenuOverlay()
+                com.kododake.aabrowser.RideActivity.open(activity, actions.getWebView())
+            },
             onQrCode = {
                 managers.overlayCoordinator.openQrCode(actions.getCurrentUrl(), fromMenu = true)
             },

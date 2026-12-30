@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — por Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — por Kododake</string>
     <string name="menu_close">Cerrar</string>
     <string name="menu_address_label">Dirección o búsqueda</string>
     <string name="secure_connection">Conexión segura</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Superior izquierda</string>
     <string name="settings_quick_action_button_position_top_right">Superior derecha</string>
     <string name="settings_start_page">Página de inicio</string>
-    <string name="settings_start_page_count">%1$d/%2$d enlaces rápidos configurados</string>
+    <string name="settings_start_page_count">%1$d enlaces rápidos configurados</string>
     <string name="settings_start_page_background_default">Fondo: degradado predeterminado</string>
     <string name="settings_start_page_background_custom">Fondo: imagen personalizada seleccionada</string>
     <string name="settings_start_page_choose_background">Elegir fondo</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Página de inicio</string>
     <string name="tab_manager_blank_subtitle">Una nueva pestaña está lista.</string>
     <string name="tab_manager_close">Cerrar pestaña</string>
-    <string name="tab_manager_max_tabs">Puedes mantener hasta %1$d pestañas abiertas.</string>
     <string name="home_page_set">Página principal actualizada</string>
     <string name="home_page_cleared">Página principal borrada</string>
     <string name="home_page_unavailable">Abre un sitio web primero.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Actualizar a precisa</string>
     <string name="location_upgrade_btn_approximate">Mantener aproximada</string>
     <string name="ssl_error_title">Advertencia de seguridad</string>
-    <string name="ssl_error_message">AABrowser detectó un problema con el certificado de seguridad de este sitio web (%1$s).\n\nEsta conexión no es segura y alguien podría intentar interceptar tus datos.</string>
+    <string name="ssl_error_message">z12 Browser detectó un problema con el certificado de seguridad de este sitio web (%1$s).\n\nEsta conexión no es segura y alguien podría intentar interceptar tus datos.</string>
     <string name="ssl_error_reason_prefix">Motivo:</string>
     <string name="ssl_error_expired">El certificado ha caducado.</string>
     <string name="ssl_error_idmismatch">El nombre de host del certificado no coincide con la dirección del sitio web.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Mostrar tarjeta de presentación en la página de inicio</string>
     <string name="settings_start_page_about_aa_anything">Acerca de AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Abrir última versión en el teléfono</string>
-    <string name="local_network_permission_permanently_denied_hint">El acceso a la red local está bloqueado. Permite el acceso a dispositivos cercanos en Ajustes de Android &gt; Aplicaciones &gt; AABrowser &gt; Permisos.</string>
+    <string name="local_network_permission_permanently_denied_hint">El acceso a la red local está bloqueado. Permite el acceso a dispositivos cercanos en Ajustes de Android &gt; Aplicaciones &gt; z12 Browser &gt; Permisos.</string>
 </resources>

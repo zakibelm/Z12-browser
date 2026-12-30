@@ -18,7 +18,6 @@
 package com.kododake.aabrowser.tabs
 
 import android.view.View
-import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.runtime.mutableStateOf
 import com.kododake.aabrowser.R
@@ -89,13 +88,6 @@ class TabManager(
     }
 
     fun createBrowserTab(initialUrl: String?, initialTitle: String = "", activate: Boolean): BrowserTab? {
-        if (browserTabs.size >= BrowserPreferences.MAX_OPEN_TABS) {
-            val message = activity.getString(R.string.tab_manager_max_tabs, BrowserPreferences.MAX_OPEN_TABS)
-            Toast.makeText(activity, message, Toast.LENGTH_SHORT).show()
-            refreshTabs()
-            return null
-        }
-
         val tab = BrowserTabFactory.createTab(
             context = activity,
             tabId = nextTabId++,

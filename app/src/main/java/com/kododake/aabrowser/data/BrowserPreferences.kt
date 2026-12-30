@@ -36,8 +36,6 @@ import com.kododake.aabrowser.ui.compose.screens.bookmarks.BookmarkEntry
 object BrowserPreferences {
     typealias TabSessionEntry = TabSessionPreferences.TabSessionEntry
 
-    const val MAX_START_PAGE_SITES = BookmarkPreferences.MAX_START_PAGE_SITES
-    const val MAX_OPEN_TABS = TabSessionPreferences.MAX_OPEN_TABS
     const val MIN_GLOBAL_SCALE_PERCENT = DisplayPreferences.MIN_GLOBAL_SCALE_PERCENT
     const val MAX_GLOBAL_SCALE_PERCENT = DisplayPreferences.MAX_GLOBAL_SCALE_PERCENT
     const val DEFAULT_GLOBAL_SCALE_PERCENT = DisplayPreferences.DEFAULT_GLOBAL_SCALE_PERCENT

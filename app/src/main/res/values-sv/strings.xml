@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — av Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — av Kododake</string>
     <string name="menu_close">Stäng</string>
     <string name="menu_address_label">Adress eller sökning</string>
     <string name="secure_connection">Säker anslutning</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Uppe till vänster</string>
     <string name="settings_quick_action_button_position_top_right">Uppe till höger</string>
     <string name="settings_start_page">Startsida</string>
-    <string name="settings_start_page_count">%1$d/%2$d snabblänkar konfigurerade</string>
+    <string name="settings_start_page_count">%1$d snabblänkar konfigurerade</string>
     <string name="settings_start_page_background_default">Bakgrund: standardgradient</string>
     <string name="settings_start_page_background_custom">Bakgrund: anpassad bild vald</string>
     <string name="settings_start_page_choose_background">Välj bakgrund</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Startsida</string>
     <string name="tab_manager_blank_subtitle">En ny flik är redo.</string>
     <string name="tab_manager_close">Stäng flik</string>
-    <string name="tab_manager_max_tabs">Du kan ha upp till %1$d flikar öppna.</string>
     <string name="home_page_set">Hemsida uppdaterad</string>
     <string name="home_page_cleared">Hemsida rensad</string>
     <string name="home_page_unavailable">Öppna en webbplats först.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Uppgradera till exakt</string>
     <string name="location_upgrade_btn_approximate">Behåll ungefärlig</string>
     <string name="ssl_error_title">Säkerhetsvarning</string>
-    <string name="ssl_error_message">AABrowser upptäckte ett problem med säkerhetscertifikatet för denna webbplats (%1$s).\n\nDenna anslutning är inte säker och någon kan försöka snappa upp dina data.</string>
+    <string name="ssl_error_message">z12 Browser upptäckte ett problem med säkerhetscertifikatet för denna webbplats (%1$s).\n\nDenna anslutning är inte säker och någon kan försöka snappa upp dina data.</string>
     <string name="ssl_error_reason_prefix">Orsak:</string>
     <string name="ssl_error_expired">Certifikatet har gått ut.</string>
     <string name="ssl_error_idmismatch">Certifikatets värdnamn matchar inte webbplatsens adress.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Visa introduktionskort på startsidan</string>
     <string name="settings_start_page_about_aa_anything">Om AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Öppna senaste versionen på telefonen</string>
-    <string name="local_network_permission_permanently_denied_hint">Åtkomst till lokalt nätverk är blockerad. Tillåt behörigheten Enheter i närheten i Android-inställningar &gt; Appar &gt; AABrowser &gt; Behörigheter.</string>
+    <string name="local_network_permission_permanently_denied_hint">Åtkomst till lokalt nätverk är blockerad. Tillåt behörigheten Enheter i närheten i Android-inställningar &gt; Appar &gt; z12 Browser &gt; Behörigheter.</string>
 </resources>

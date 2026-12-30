@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — بواسطة Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — بواسطة Kododake</string>
     <string name="menu_close">إغلاق</string>
     <string name="menu_address_label">العنوان أو البحث</string>
     <string name="secure_connection">اتصال آمن</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">أعلى اليسار</string>
     <string name="settings_quick_action_button_position_top_right">أعلى اليمين</string>
     <string name="settings_start_page">صفحة البداية</string>
-    <string name="settings_start_page_count">تم تكوين %1$d/%2$d روابط سريعة</string>
+    <string name="settings_start_page_count">تم تكوين %1$d روابط سريعة</string>
     <string name="settings_start_page_background_default">الخلفية: التدرج الافتراضي</string>
     <string name="settings_start_page_background_custom">الخلفية: تم تحديد صورة مخصصة</string>
     <string name="settings_start_page_choose_background">اختيار خلفية</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">صفحة البداية</string>
     <string name="tab_manager_blank_subtitle">علامة تبويب جديدة جاهزة.</string>
     <string name="tab_manager_close">إغلاق علامة التبويب</string>
-    <string name="tab_manager_max_tabs">يمكنك إبقاء ما يصل إلى %1$d علامات تبويب مفتوحة.</string>
     <string name="home_page_set">تم تحديث الصفحة الرئيسية</string>
     <string name="home_page_cleared">تم مسح الصفحة الرئيسية</string>
     <string name="home_page_unavailable">افتح موقع ويب أولاً.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">الترقية إلى دقيق</string>
     <string name="location_upgrade_btn_approximate">إبقاء تقريبي</string>
     <string name="ssl_error_title">تحذير أمني</string>
-    <string name="ssl_error_message">اكتشف AABrowser مشكلة في شهادة الأمان لهذا الموقع (%1$s).\n\nهذا الاتصال غير آمن، وقد يحاول شخص ما اعتراض بياناتك.</string>
+    <string name="ssl_error_message">اكتشف z12 Browser مشكلة في شهادة الأمان لهذا الموقع (%1$s).\n\nهذا الاتصال غير آمن، وقد يحاول شخص ما اعتراض بياناتك.</string>
     <string name="ssl_error_reason_prefix">السبب:</string>
     <string name="ssl_error_expired">انتهت صلاحية الشهادة.</string>
     <string name="ssl_error_idmismatch">اسم المضيف في الشهادة لا يطابق عنوان الموقع.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">عرض بطاقة التعريف على صفحة البداية</string>
     <string name="settings_start_page_about_aa_anything">حول AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">فتح أحدث إصدار على الهاتف</string>
-    <string name="local_network_permission_permanently_denied_hint">تم حظر الوصول إلى الشبكة المحلية. يرجى السماح بإذن الأجهزة القريبة من إعدادات Android &gt; التطبيقات &gt; AABrowser &gt; الأذونات.</string>
+    <string name="local_network_permission_permanently_denied_hint">تم حظر الوصول إلى الشبكة المحلية. يرجى السماح بإذن الأجهزة القريبة من إعدادات Android &gt; التطبيقات &gt; z12 Browser &gt; الأذونات.</string>
 </resources>

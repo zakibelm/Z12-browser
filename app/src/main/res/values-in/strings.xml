@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — oleh Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — oleh Kododake</string>
     <string name="menu_close">Tutup</string>
     <string name="menu_address_label">Alamat atau pencarian</string>
     <string name="secure_connection">Koneksi aman</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Kiri atas</string>
     <string name="settings_quick_action_button_position_top_right">Kanan atas</string>
     <string name="settings_start_page">Halaman awal</string>
-    <string name="settings_start_page_count">%1$d/%2$d tautan cepat dikonfigurasi</string>
+    <string name="settings_start_page_count">%1$d tautan cepat dikonfigurasi</string>
     <string name="settings_start_page_background_default">Latar belakang: gradien bawaan</string>
     <string name="settings_start_page_background_custom">Latar belakang: gambar kustom dipilih</string>
     <string name="settings_start_page_choose_background">Pilih latar belakang</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Halaman Awal</string>
     <string name="tab_manager_blank_subtitle">Tab baru sudah siap.</string>
     <string name="tab_manager_close">Tutup tab</string>
-    <string name="tab_manager_max_tabs">Anda dapat membuka hingga %1$d tab.</string>
     <string name="home_page_set">Halaman beranda diperbarui</string>
     <string name="home_page_cleared">Halaman beranda dibersihkan</string>
     <string name="home_page_unavailable">Buka situs web terlebih dahulu.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Tingkatkan ke presisi</string>
     <string name="location_upgrade_btn_approximate">Pertahankan perkiraan</string>
     <string name="ssl_error_title">Peringatan Keamanan</string>
-    <string name="ssl_error_message">AABrowser mendeteksi masalah dengan sertifikat keamanan situs web ini (%1$s).\n\nKoneksi ini tidak aman, dan seseorang mungkin mencoba menyadap data Anda.</string>
+    <string name="ssl_error_message">z12 Browser mendeteksi masalah dengan sertifikat keamanan situs web ini (%1$s).\n\nKoneksi ini tidak aman, dan seseorang mungkin mencoba menyadap data Anda.</string>
     <string name="ssl_error_reason_prefix">Alasan:</string>
     <string name="ssl_error_expired">Sertifikat telah kedaluwarsa.</string>
     <string name="ssl_error_idmismatch">Nama host sertifikat tidak cocok dengan alamat situs web.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Tampilkan kartu pengenalan di halaman awal</string>
     <string name="settings_start_page_about_aa_anything">Tentang AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Buka rilis terbaru di ponsel</string>
-    <string name="local_network_permission_permanently_denied_hint">Akses jaringan lokal diblokir. Harap izinkan izin Perangkat di sekitar pada Setelan Android &gt; Aplikasi &gt; AABrowser &gt; Izin.</string>
+    <string name="local_network_permission_permanently_denied_hint">Akses jaringan lokal diblokir. Harap izinkan izin Perangkat di sekitar pada Setelan Android &gt; Aplikasi &gt; z12 Browser &gt; Izin.</string>
 </resources>

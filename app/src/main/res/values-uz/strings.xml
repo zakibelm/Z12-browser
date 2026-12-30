@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — Kododake tomonidan</string>
+    <string name="app_credit">z12 Browser · AABrowser — Kododake tomonidan</string>
     <string name="menu_close">Yopish</string>
     <string name="menu_address_label">Manzil yoki qidiruv</string>
     <string name="secure_connection">Xavfsiz ulanish</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Yuqori chap</string>
     <string name="settings_quick_action_button_position_top_right">Yuqori o\'ng</string>
     <string name="settings_start_page">Start sahifasi</string>
-    <string name="settings_start_page_count">%1$d/%2$d tezkor havolalar sozlangan</string>
+    <string name="settings_start_page_count">%1$d tezkor havolalar sozlangan</string>
     <string name="settings_start_page_background_default">Fon: standart gradient</string>
     <string name="settings_start_page_background_custom">Fon: maxsus rasm tanlangan</string>
     <string name="settings_start_page_choose_background">Fon tanlash</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Start sahifasi</string>
     <string name="tab_manager_blank_subtitle">Yangi varaq tayyor.</string>
     <string name="tab_manager_close">Varaqni yopish</string>
-    <string name="tab_manager_max_tabs">Siz ko\'pi bilan %1$d ta varaqni ochiq saqlashingiz mumkin.</string>
     <string name="home_page_set">Bosh sahifa yangilandi</string>
     <string name="home_page_cleared">Bosh sahifa tozalandi</string>
     <string name="home_page_unavailable">Avval veb-saytni oching.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Aniqqa o\'tkazish</string>
     <string name="location_upgrade_btn_approximate">Taxminiyni saqlash</string>
     <string name="ssl_error_title">Xavfsizlik ogohlantirishi</string>
-    <string name="ssl_error_message">AABrowser ushbu veb-sayt (%1$s) xavfsizlik sertifikatida muammo aniqladi.\n\nUshbu ulanish xavfsiz emas va kimdir ma\'lumotlaringizni tutib olishga urinayotgan bo\'lishi mumkin.</string>
+    <string name="ssl_error_message">z12 Browser ushbu veb-sayt (%1$s) xavfsizlik sertifikatida muammo aniqladi.\n\nUshbu ulanish xavfsiz emas va kimdir ma\'lumotlaringizni tutib olishga urinayotgan bo\'lishi mumkin.</string>
     <string name="ssl_error_reason_prefix">Sabab:</string>
     <string name="ssl_error_expired">Sertifikat muddati tugagan.</string>
     <string name="ssl_error_idmismatch">Sertifikat xost nomi veb-sayt manziliga mos kelmaydi.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Start sahifasida tanishtiruv kartasini ko\'rsatish</string>
     <string name="settings_start_page_about_aa_anything">AA Anything haqida</string>
     <string name="settings_start_page_about_aa_anything_desc">Telefonda oxirgi relizni ochish</string>
-    <string name="local_network_permission_permanently_denied_hint">Mahalliy tarmoqqa kirish bloklangan. Android Sozlamalar &gt; Ilovalar &gt; AABrowser &gt; Ruxsatlar bo\'limida yaqin atrofdagi qurilmalarga ruxsat bering.</string>
+    <string name="local_network_permission_permanently_denied_hint">Mahalliy tarmoqqa kirish bloklangan. Android Sozlamalar &gt; Ilovalar &gt; z12 Browser &gt; Ruxsatlar bo\'limida yaqin atrofdagi qurilmalarga ruxsat bering.</string>
 </resources>

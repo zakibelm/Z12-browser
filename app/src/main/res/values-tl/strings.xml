@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — gawa ni Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — gawa ni Kododake</string>
     <string name="menu_close">Isara</string>
     <string name="menu_address_label">Address o paghahanap</string>
     <string name="secure_connection">Ligtas na koneksyon</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Itaas kaliwa</string>
     <string name="settings_quick_action_button_position_top_right">Itaas kanan</string>
     <string name="settings_start_page">Start page</string>
-    <string name="settings_start_page_count">%1$d/%2$d mabilisang link ang naka-configure</string>
+    <string name="settings_start_page_count">%1$d mabilisang link ang naka-configure</string>
     <string name="settings_start_page_background_default">Background: default na gradient</string>
     <string name="settings_start_page_background_custom">Background: napili ang custom na larawan</string>
     <string name="settings_start_page_choose_background">Pumili ng background</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Start Page</string>
     <string name="tab_manager_blank_subtitle">Handa na ang isang bagong tab.</string>
     <string name="tab_manager_close">Isara ang tab</string>
-    <string name="tab_manager_max_tabs">Maaari kang magpanatili ng hanggang %1$d bukas na tab.</string>
     <string name="home_page_set">Na-update ang home page</string>
     <string name="home_page_cleared">Na-clear ang home page</string>
     <string name="home_page_unavailable">Magbukas muna ng website.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">I-upgrade sa eksakto</string>
     <string name="location_upgrade_btn_approximate">Panatilihin ang tinataya</string>
     <string name="ssl_error_title">Babala sa Seguridad</string>
-    <string name="ssl_error_message">Nakakita ang AABrowser ng problema sa security certificate ng website na ito (%1$s).\n\nHindi ligtas ang koneksyong ito, at maaaring may sumusubok na harangin ang iyong data.</string>
+    <string name="ssl_error_message">Nakakita ang z12 Browser ng problema sa security certificate ng website na ito (%1$s).\n\nHindi ligtas ang koneksyong ito, at maaaring may sumusubok na harangin ang iyong data.</string>
     <string name="ssl_error_reason_prefix">Dahilan:</string>
     <string name="ssl_error_expired">Nag-expire na ang certificate.</string>
     <string name="ssl_error_idmismatch">Hindi tumutugma ang hostname ng certificate sa address ng website.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Ipakita ang card ng pagpapakilala sa start page</string>
     <string name="settings_start_page_about_aa_anything">Tungkol sa AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Buksan ang pinakabagong release sa telepono</string>
-    <string name="local_network_permission_permanently_denied_hint">Naka-block ang local network access. Pakipayagan ang Nearby devices permission sa Android Settings &gt; Apps &gt; AABrowser &gt; Permissions.</string>
+    <string name="local_network_permission_permanently_denied_hint">Naka-block ang local network access. Pakipayagan ang Nearby devices permission sa Android Settings &gt; Apps &gt; z12 Browser &gt; Permissions.</string>
 </resources>

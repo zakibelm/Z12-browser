@@ -22,7 +22,7 @@ import org.json.JSONArray
 
 object StartPagePreferences {
     const val PREFS_NAME = "browser_prefs"
-    const val MAX_START_PAGE_SITES = 6
+    private const val INITIAL_SLOTS = 6
 
     private const val KEY_START_PAGE_SLOTS = "start_page_slots"
     private const val KEY_START_PAGE_BACKGROUND_URI = "start_page_background_uri"
@@ -32,13 +32,8 @@ object StartPagePreferences {
     private var cachedStartPageSlots: List<String?>? = null
 
     fun getStartPageSlots(context: Context): List<String?> {
-        val cached = cachedStartPageSlots
-        if (cached != null) return cached
-
-        val slots = loadStartPageSlots(context)
-        val result = slots.map { it.ifBlank { null } }
-        cachedStartPageSlots = result
-        return result
+        val slots = loadStartPageSlots(context).map { it.ifBlank { null } }
+        return if (null in slots) slots else slots + listOf(null)
     }
 
     fun getStartPageSites(context: Context): List<String> {
@@ -53,8 +48,8 @@ object StartPagePreferences {
     fun isStartPageSite(context: Context, url: String): Boolean = findStartPageSlot(context, url) >= 0
 
     fun setStartPageSlot(context: Context, index: Int, url: String?) {
-        if (index !in 0 until MAX_START_PAGE_SITES) return
-        val slots = loadStartPageSlots(context).toMutableList()
+        val slots = getStartPageSlots(context).map { it.orEmpty() }.toMutableList()
+        if (index !in slots.indices) return
         val normalized = url?.trim().orEmpty()
         if (normalized.isBlank()) {
             slots[index] = ""
@@ -76,7 +71,7 @@ object StartPagePreferences {
     }
 
     fun setStartPageSlots(context: Context, slots: List<String?>) {
-        val normalized = MutableList(MAX_START_PAGE_SITES) { index ->
+        val normalized = MutableList(maxOf(INITIAL_SLOTS, slots.size)) { index ->
             val raw = slots.getOrNull(index)?.trim().orEmpty()
             if (raw.isNotBlank()) {
                 val navigable = UrlFormatter.formatNavigableUrl(raw)
@@ -114,7 +109,7 @@ object StartPagePreferences {
             .putBoolean(KEY_SHOW_AA_ANYTHING_PROMOTION, show).apply()
     }
 
-    private fun defaultSlots(): MutableList<String> = MutableList(MAX_START_PAGE_SITES) { index ->
+    private fun defaultSlots(): MutableList<String> = MutableList(INITIAL_SLOTS) { index ->
         BookmarkPreferences.DEFAULT_BOOKMARKS.getOrElse(index) { "" }
     }
 
@@ -134,14 +129,14 @@ object StartPagePreferences {
         return runCatching {
             val array = JSONArray(serialized)
             val storedLength = array.length()
-            val slots = MutableList(MAX_START_PAGE_SITES) { index ->
+            val slots = MutableList(maxOf(INITIAL_SLOTS, storedLength)) { index ->
                 if (index < storedLength) {
                     array.optString(index).trim().takeIf { UrlFormatter.isHttpOrHttps(it) }.orEmpty()
                 } else {
                     BookmarkPreferences.DEFAULT_BOOKMARKS.getOrElse(index) { "" }
                 }
             }
-            if (storedLength < MAX_START_PAGE_SITES) persistStartPageSlots(context, slots)
+            if (storedLength < INITIAL_SLOTS) persistStartPageSlots(context, slots)
             cachedStartPageSlots = slots.map { it.ifBlank { null } }
             slots
         }.getOrElse {
@@ -152,8 +147,8 @@ object StartPagePreferences {
     }
 
     internal fun persistStartPageSlots(context: Context, slots: List<String>) {
-        val normalizedSlots = MutableList(MAX_START_PAGE_SITES) { "" }
-        slots.take(MAX_START_PAGE_SITES).forEachIndexed { index, value ->
+        val normalizedSlots = MutableList(slots.size) { "" }
+        slots.forEachIndexed { index, value ->
             normalizedSlots[index] = value.trim().takeIf { UrlFormatter.isHttpOrHttps(it) }.orEmpty()
         }
 

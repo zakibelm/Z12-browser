@@ -23,7 +23,6 @@ import org.json.JSONObject
 
 object TabSessionPreferences {
     const val PREFS_NAME = "browser_prefs"
-    const val MAX_OPEN_TABS = 8
 
     private const val KEY_LAST_URL = "last_url"
     private const val KEY_RESUME_LAST_PAGE_ON_LAUNCH = "resume_last_page_on_launch"
@@ -96,7 +95,7 @@ object TabSessionPreferences {
                         add(TabSessionEntry(url = normalizedUrl.ifEmpty { null }, title = title))
                     }
                 }
-            }.take(MAX_OPEN_TABS)
+            }
         }.getOrDefault(emptyList())
     }
 
@@ -112,7 +111,7 @@ object TabSessionPreferences {
         activeIndex: Int
     ) {
         val normalizedTabs = buildList {
-            tabs.take(MAX_OPEN_TABS).forEach { tab ->
+            tabs.forEach { tab ->
                 val normalizedUrl = tab.url
                     ?.trim()
                     ?.takeIf { UrlFormatter.isHttpOrHttps(it) }

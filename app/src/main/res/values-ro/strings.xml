@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — de Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — de Kododake</string>
     <string name="menu_close">Închide</string>
     <string name="menu_address_label">Adresă sau căutare</string>
     <string name="secure_connection">Conexiune securizată</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Stânga sus</string>
     <string name="settings_quick_action_button_position_top_right">Dreapta sus</string>
     <string name="settings_start_page">Pagină de start</string>
-    <string name="settings_start_page_count">%1$d/%2$d linkuri rapide configurate</string>
+    <string name="settings_start_page_count">%1$d linkuri rapide configurate</string>
     <string name="settings_start_page_background_default">Fundal: gradient implicit</string>
     <string name="settings_start_page_background_custom">Fundal: imagine personalizată selectată</string>
     <string name="settings_start_page_choose_background">Alege fundalul</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Pagină de start</string>
     <string name="tab_manager_blank_subtitle">O filă nouă este pregătită.</string>
     <string name="tab_manager_close">Închide fila</string>
-    <string name="tab_manager_max_tabs">Poți păstra până la %1$d file deschise.</string>
     <string name="home_page_set">Pagina principală a fost actualizată</string>
     <string name="home_page_cleared">Pagina principală a fost ștearsă</string>
     <string name="home_page_unavailable">Deschide mai întâi un site web.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Treci la exactă</string>
     <string name="location_upgrade_btn_approximate">Păstrează aproximativă</string>
     <string name="ssl_error_title">Avertisment de securitate</string>
-    <string name="ssl_error_message">AABrowser a detectat o problemă cu certificatul de securitate al acestui site web (%1$s).\n\nAceastă conexiune nu este securizată și cineva ar putea încerca să îți intercepteze datele.</string>
+    <string name="ssl_error_message">z12 Browser a detectat o problemă cu certificatul de securitate al acestui site web (%1$s).\n\nAceastă conexiune nu este securizată și cineva ar putea încerca să îți intercepteze datele.</string>
     <string name="ssl_error_reason_prefix">Motiv:</string>
     <string name="ssl_error_expired">Certificatul a expirat.</string>
     <string name="ssl_error_idmismatch">Numele gazdei din certificat nu se potrivește cu adresa site-ului.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Afișează cardul de prezentare pe pagina de start</string>
     <string name="settings_start_page_about_aa_anything">Despre AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Deschide ultima versiune pe telefon</string>
-    <string name="local_network_permission_permanently_denied_hint">Accesul la rețeaua locală este blocat. Permiteți accesul la dispozitivele din apropiere în Setări Android &gt; Aplicații &gt; AABrowser &gt; Permisiuni.</string>
+    <string name="local_network_permission_permanently_denied_hint">Accesul la rețeaua locală este blocat. Permiteți accesul la dispozitivele din apropiere în Setări Android &gt; Aplicații &gt; z12 Browser &gt; Permisiuni.</string>
 </resources>

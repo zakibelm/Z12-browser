@@ -87,6 +87,12 @@ fun BrowserMenuSheet(
 
             Spacer(Modifier.height(10.dp))
 
+            androidx.compose.material3.Button(onClick = actions.onRide) {
+                androidx.compose.material3.Text("Lecteur • Audio en conduite")
+            }
+            androidx.compose.material3.TextButton(onClick = actions.onQrCode) {
+                androidx.compose.material3.Text("Passager • QR de la page")
+            }
             MenuQuickActionsGrid(
                 onBookmarks = actions.onBookmarks,
                 onQrCode = actions.onQrCode,

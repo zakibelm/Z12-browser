@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name" translatable="false">AABrowser</string>
-    <string name="app_credit">AABrowser — by Kododake</string>
+    <string name="app_name" translatable="false">z12 Browser</string>
+    <string name="app_credit">z12 Browser · AABrowser — by Kododake</string>
     <string name="author_name" translatable="false">Kododake</string>
-    <string name="menu_title" translatable="false">AABrowser</string>
+    <string name="menu_title" translatable="false">z12 Browser</string>
     <string name="menu_close">Close</string>
     <string name="menu_address_label">Address or search</string>
     
@@ -106,7 +106,7 @@
     <string name="settings_quick_action_button_position_top_left">Top left</string>
     <string name="settings_quick_action_button_position_top_right">Top right</string>
     <string name="settings_start_page">Start page</string>
-    <string name="settings_start_page_count">%1$d/%2$d quick links configured</string>
+    <string name="settings_start_page_count">%1$d quick links configured</string>
     <string name="settings_start_page_background_default">Background: default gradient</string>
     <string name="settings_start_page_background_custom">Background: custom image selected</string>
     <string name="settings_start_page_choose_background">Choose background</string>
@@ -170,7 +170,7 @@
     <string name="menu_start_page_add_current">Add current page to start page</string>
     <string name="menu_home_page_set_current">Set current page as home page</string>
     <string name="start_page_title">Start Page</string>
-    <string name="start_page_headline" translatable="false">AABrowser</string>
+    <string name="start_page_headline" translatable="false">z12 Browser</string>
     <string name="start_page_subtitle">Quick access for the sites you use most.</string>
     <string name="start_page_card_title">Quick Links</string>
     <string name="start_page_quick_links_hint">Press and hold a tile to drag and reorder. Tap to open or configure.</string>
@@ -199,7 +199,6 @@
     <string name="tab_manager_blank_title">Start Page</string>
     <string name="tab_manager_blank_subtitle">A fresh tab is ready.</string>
     <string name="tab_manager_close">Close tab</string>
-    <string name="tab_manager_max_tabs">You can keep up to %1$d tabs open.</string>
     <string name="home_page_set">Home page updated</string>
     <string name="home_page_cleared">Home page cleared</string>
     <string name="home_page_unavailable">Open a website first.</string>
@@ -211,7 +210,7 @@
     <string name="location_upgrade_btn_precise">Upgrade to precise</string>
     <string name="location_upgrade_btn_approximate">Keep approximate</string>
     <string name="ssl_error_title">Security Warning</string>
-    <string name="ssl_error_message">AABrowser detected a problem with the security certificate of this website (%1$s).\n\nThis connection is not secure, and someone might be trying to intercept your data.</string>
+    <string name="ssl_error_message">z12 Browser detected a problem with the security certificate of this website (%1$s).\n\nThis connection is not secure, and someone might be trying to intercept your data.</string>
     <string name="ssl_error_reason_prefix">Reason:</string>
     <string name="ssl_error_expired">The certificate has expired.</string>
     <string name="ssl_error_idmismatch">The certificate hostname does not match the website address.</string>
@@ -233,5 +232,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Display introduction card on start page</string>
     <string name="settings_start_page_about_aa_anything">About AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Open latest release on phone</string>
-    <string name="local_network_permission_permanently_denied_hint">Local network access is blocked. Please allow Nearby devices permission in Android Settings &gt; Apps &gt; AABrowser &gt; Permissions.</string>
+    <string name="local_network_permission_permanently_denied_hint">Local network access is blocked. Please allow Nearby devices permission in Android Settings &gt; Apps &gt; z12 Browser &gt; Permissions.</string>
 </resources>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — bởi Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — bởi Kododake</string>
     <string name="menu_close">Đóng</string>
     <string name="menu_address_label">Địa chỉ hoặc tìm kiếm</string>
     <string name="secure_connection">Kết nối an toàn</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Trên cùng bên trái</string>
     <string name="settings_quick_action_button_position_top_right">Trên cùng bên phải</string>
     <string name="settings_start_page">Trang bắt đầu</string>
-    <string name="settings_start_page_count">Đã cấu hình %1$d/%2$d liên kết nhanh</string>
+    <string name="settings_start_page_count">Đã cấu hình %1$d liên kết nhanh</string>
     <string name="settings_start_page_background_default">Hình nền: dải màu mặc định</string>
     <string name="settings_start_page_background_custom">Hình nền: đã chọn ảnh tùy chỉnh</string>
     <string name="settings_start_page_choose_background">Chọn hình nền</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Trang bắt đầu</string>
     <string name="tab_manager_blank_subtitle">Một thẻ mới đã sẵn sàng.</string>
     <string name="tab_manager_close">Đóng thẻ</string>
-    <string name="tab_manager_max_tabs">Bạn có thể giữ tối đa %1$d thẻ đang mở.</string>
     <string name="home_page_set">Đã cập nhật trang chủ</string>
     <string name="home_page_cleared">Đã xóa trang chủ</string>
     <string name="home_page_unavailable">Hãy mở một trang web trước.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Nâng cấp lên chính xác</string>
     <string name="location_upgrade_btn_approximate">Giữ gần đúng</string>
     <string name="ssl_error_title">Cảnh báo bảo mật</string>
-    <string name="ssl_error_message">AABrowser phát hiện sự cố với chứng chỉ bảo mật của trang web này (%1$s).\n\nKết nối này không an toàn và ai đó có thể đang cố chặn dữ liệu của bạn.</string>
+    <string name="ssl_error_message">z12 Browser phát hiện sự cố với chứng chỉ bảo mật của trang web này (%1$s).\n\nKết nối này không an toàn và ai đó có thể đang cố chặn dữ liệu của bạn.</string>
     <string name="ssl_error_reason_prefix">Lý do:</string>
     <string name="ssl_error_expired">Chứng chỉ đã hết hạn.</string>
     <string name="ssl_error_idmismatch">Tên máy chủ của chứng chỉ không khớp với địa chỉ trang web.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Hiển thị thẻ giới thiệu trên trang bắt đầu</string>
     <string name="settings_start_page_about_aa_anything">Giới thiệu AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Mở bản phát hành mới nhất trên điện thoại</string>
-    <string name="local_network_permission_permanently_denied_hint">Quyền truy cập mạng cục bộ đã bị chặn. Vui lòng cấp quyền Thiết bị lân cận trong Cài đặt Android &gt; Ứng dụng &gt; AABrowser &gt; Quyền.</string>
+    <string name="local_network_permission_permanently_denied_hint">Quyền truy cập mạng cục bộ đã bị chặn. Vui lòng cấp quyền Thiết bị lân cận trong Cài đặt Android &gt; Ứng dụng &gt; z12 Browser &gt; Quyền.</string>
 </resources>

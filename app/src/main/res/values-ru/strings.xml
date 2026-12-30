@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — от Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — от Kododake</string>
     <string name="menu_close">Закрыть</string>
     <string name="menu_address_label">Адрес или поиск</string>
     <string name="secure_connection">Защищённое соединение</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Сверху слева</string>
     <string name="settings_quick_action_button_position_top_right">Сверху справа</string>
     <string name="settings_start_page">Стартовая страница</string>
-    <string name="settings_start_page_count">Настроено быстрых ссылок: %1$d/%2$d</string>
+    <string name="settings_start_page_count">Настроено быстрых ссылок: %1$d</string>
     <string name="settings_start_page_background_default">Фон: градиент по умолчанию</string>
     <string name="settings_start_page_background_custom">Фон: выбрано своё изображение</string>
     <string name="settings_start_page_choose_background">Выбрать фон</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Стартовая страница</string>
     <string name="tab_manager_blank_subtitle">Новая вкладка готова.</string>
     <string name="tab_manager_close">Закрыть вкладку</string>
-    <string name="tab_manager_max_tabs">Можно держать открытыми до %1$d вкладок.</string>
     <string name="home_page_set">Домашняя страница обновлена</string>
     <string name="home_page_cleared">Домашняя страница очищена</string>
     <string name="home_page_unavailable">Сначала откройте веб-сайт.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Разрешить точное</string>
     <string name="location_upgrade_btn_approximate">Оставить приблизительное</string>
     <string name="ssl_error_title">Предупреждение безопасности</string>
-    <string name="ssl_error_message">AABrowser обнаружил проблему с сертификатом безопасности этого сайта (%1$s).\n\nЭто соединение небезопасно, и злоумышленники могут попытаться перехватить ваши данные.</string>
+    <string name="ssl_error_message">z12 Browser обнаружил проблему с сертификатом безопасности этого сайта (%1$s).\n\nЭто соединение небезопасно, и злоумышленники могут попытаться перехватить ваши данные.</string>
     <string name="ssl_error_reason_prefix">Причина:</string>
     <string name="ssl_error_expired">Срок действия сертификата истёк.</string>
     <string name="ssl_error_idmismatch">Имя хоста в сертификате не совпадает с адресом сайта.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Отображать карточку-знакомство на стартовой странице</string>
     <string name="settings_start_page_about_aa_anything">О приложении AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Открыть последний релиз на телефоне</string>
-    <string name="local_network_permission_permanently_denied_hint">Доступ к локальной сети заблокирован. Разрешите доступ к устройствам поблизости в Настройках Android &gt; Приложения &gt; AABrowser &gt; Разрешения.</string>
+    <string name="local_network_permission_permanently_denied_hint">Доступ к локальной сети заблокирован. Разрешите доступ к устройствам поблизости в Настройках Android &gt; Приложения &gt; z12 Browser &gt; Разрешения.</string>
 </resources>

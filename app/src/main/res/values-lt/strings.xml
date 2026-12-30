@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — sukūrė Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — sukūrė Kododake</string>
     <string name="menu_close">Uždaryti</string>
     <string name="menu_address_label">Adresas arba paieška</string>
     <string name="secure_connection">Saugus ryšys</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Viršuje kairėje</string>
     <string name="settings_quick_action_button_position_top_right">Viršuje dešinėje</string>
     <string name="settings_start_page">Pradžios puslapis</string>
-    <string name="settings_start_page_count">Sukonfigūruota sparčiųjų nuorodų: %1$d/%2$d</string>
+    <string name="settings_start_page_count">Sukonfigūruota sparčiųjų nuorodų: %1$d</string>
     <string name="settings_start_page_background_default">Fonas: numatytasis gradientas</string>
     <string name="settings_start_page_background_custom">Fonas: pasirinktas savas paveikslėlis</string>
     <string name="settings_start_page_choose_background">Pasirinkti foną</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Pradžios puslapis</string>
     <string name="tab_manager_blank_subtitle">Naujas skirtukas paruoštas.</string>
     <string name="tab_manager_close">Uždaryti skirtuką</string>
-    <string name="tab_manager_max_tabs">Galite laikyti atidarytus iki %1$d skirtukų.</string>
     <string name="home_page_set">Pagrindinis puslapis atnaujintas</string>
     <string name="home_page_cleared">Pagrindinis puslapis išvalytas</string>
     <string name="home_page_unavailable">Pirmiausia atidarykite svetainę.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Pereiti prie tikslios</string>
     <string name="location_upgrade_btn_approximate">Palikti apytikslę</string>
     <string name="ssl_error_title">Saugos įspėjimas</string>
-    <string name="ssl_error_message">AABrowser aptiko problemą su šios svetainės (%1$s) saugos sertifikatu.\n\nŠis ryšys nesaugus ir kažkas gali bandyti perimti jūsų duomenis.</string>
+    <string name="ssl_error_message">z12 Browser aptiko problemą su šios svetainės (%1$s) saugos sertifikatu.\n\nŠis ryšys nesaugus ir kažkas gali bandyti perimti jūsų duomenis.</string>
     <string name="ssl_error_reason_prefix">Priežastis:</string>
     <string name="ssl_error_expired">Sertifikatas nebegalioja.</string>
     <string name="ssl_error_idmismatch">Sertifikato mazgo pavadinimas neatitinka svetainės adreso.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Rodyti pristatymo kortelę pradžios puslapyje</string>
     <string name="settings_start_page_about_aa_anything">Apie AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Atidaryti naujausią leidimą telefone</string>
-    <string name="local_network_permission_permanently_denied_hint">Prieiga prie vietinio tinklo užblokuota. Suteikite netoliese esančių įrenginių leidimą: Android Nustatymai &gt; Programos &gt; AABrowser &gt; Leidimai.</string>
+    <string name="local_network_permission_permanently_denied_hint">Prieiga prie vietinio tinklo užblokuota. Suteikite netoliese esančių įrenginių leidimą: Android Nustatymai &gt; Programos &gt; z12 Browser &gt; Leidimai.</string>
 </resources>

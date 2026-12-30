@@ -30,6 +30,7 @@ data class MenuActions(
     val onNewTab: () -> Unit = {},
     val onTabs: () -> Unit = {},
     val onBookmarks: () -> Unit = {},
+    val onRide: () -> Unit = {},
     val onQrCode: () -> Unit = {},
     val onCheckUpdate: () -> Unit = {},
     val onSettings: () -> Unit = {},

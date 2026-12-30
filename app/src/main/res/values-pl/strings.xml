@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — autor: Kododake</string>
+    <string name="app_credit">z12 Browser · AABrowser — autor: Kododake</string>
     <string name="menu_close">Zamknij</string>
     <string name="menu_address_label">Adres lub wyszukiwanie</string>
     <string name="secure_connection">Bezpieczne połączenie</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">Lewy górny</string>
     <string name="settings_quick_action_button_position_top_right">Prawy górny</string>
     <string name="settings_start_page">Strona startowa</string>
-    <string name="settings_start_page_count">Skonfigurowano %1$d/%2$d szybkich linków</string>
+    <string name="settings_start_page_count">Skonfigurowano %1$d szybkich linków</string>
     <string name="settings_start_page_background_default">Tło: domyślny gradient</string>
     <string name="settings_start_page_background_custom">Tło: wybrano własny obraz</string>
     <string name="settings_start_page_choose_background">Wybierz tło</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">Strona startowa</string>
     <string name="tab_manager_blank_subtitle">Nowa karta jest gotowa.</string>
     <string name="tab_manager_close">Zamknij kartę</string>
-    <string name="tab_manager_max_tabs">Możesz mieć otwartych maksymalnie %1$d kart.</string>
     <string name="home_page_set">Zaktualizowano stronę główną</string>
     <string name="home_page_cleared">Wyczyszczono stronę główną</string>
     <string name="home_page_unavailable">Najpierw otwórz stronę internetową.</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">Przełącz na dokładną</string>
     <string name="location_upgrade_btn_approximate">Zachowaj przybliżoną</string>
     <string name="ssl_error_title">Ostrzeżenie bezpieczeństwa</string>
-    <string name="ssl_error_message">AABrowser wykrył problem z certyfikatem bezpieczeństwa tej witryny (%1$s).\n\nTo połączenie nie jest bezpieczne i ktoś może próbować przechwycić Twoje dane.</string>
+    <string name="ssl_error_message">z12 Browser wykrył problem z certyfikatem bezpieczeństwa tej witryny (%1$s).\n\nTo połączenie nie jest bezpieczne i ktoś może próbować przechwycić Twoje dane.</string>
     <string name="ssl_error_reason_prefix">Powód:</string>
     <string name="ssl_error_expired">Certyfikat wygasł.</string>
     <string name="ssl_error_idmismatch">Nazwa hosta w certyfikacie nie pasuje do adresu witryny.</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">Wyświetlaj kartę powitalną na stronie startowej</string>
     <string name="settings_start_page_about_aa_anything">O aplikacji AA Anything</string>
     <string name="settings_start_page_about_aa_anything_desc">Otwórz najnowsze wydanie na telefonie</string>
-    <string name="local_network_permission_permanently_denied_hint">Dostęp do sieci lokalnej jest zablokowany. Zezwól na dostęp do urządzeń w pobliżu w Ustawieniach Androida &gt; Aplikacje &gt; AABrowser &gt; Uprawnienia.</string>
+    <string name="local_network_permission_permanently_denied_hint">Dostęp do sieci lokalnej jest zablokowany. Zezwól na dostęp do urządzeń w pobliżu w Ustawieniach Androida &gt; Aplikacje &gt; z12 Browser &gt; Uprawnienia.</string>
 </resources>

@@ -11,16 +11,18 @@ plugins {
 }
 
 android {
+    useLibrary("android.car", false)
     namespace = "com.kododake.aabrowser"
     compileSdk = 37
     compileSdkMinor = 2
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
-        applicationId = "com.kododake.aabrowser"
-        minSdk = 35
+        applicationId = "app.z12.browser"
+        minSdk = 29
         targetSdk = 37
-        versionCode = 11
-        versionName = "3.5"
+        versionCode = 2
+        versionName = "1.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -76,7 +78,7 @@ android {
     androidComponents {
         onVariants { variant ->
             val vNameStr = android.defaultConfig.versionName ?: "unknown"
-            val appNameStr = "AABrowser"
+            val appNameStr = "z12-Browser"
             val isDebug = variant.buildType == "debug"
             val debugSuffixStr = if (isDebug) "_debug" else ""
 
@@ -131,7 +133,7 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.google.oss.licenses)
-    implementation("com.github.woheller69:FreeDroidWarn:V1.+")
+    implementation("com.github.woheller69:FreeDroidWarn:V1.14")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

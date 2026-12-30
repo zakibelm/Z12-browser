@@ -54,6 +54,7 @@ class PermissionManager(private val activity: AppCompatActivity) {
     }
 
     fun hasLocalNetworkPermission(): Boolean {
+        if (android.os.Build.VERSION.SDK_INT < 37) return true
         val granted = ContextCompat.checkSelfPermission(activity, Manifest.permission.ACCESS_LOCAL_NETWORK) == PackageManager.PERMISSION_GRANTED
         if (granted) {
             localNetworkPermanentlyDenied = false

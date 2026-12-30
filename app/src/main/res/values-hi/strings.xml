@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_credit">AABrowser — Kododake द्वारा</string>
+    <string name="app_credit">z12 Browser · AABrowser — Kododake द्वारा</string>
     <string name="menu_close">बंद करें</string>
     <string name="menu_address_label">पता या खोज</string>
     <string name="secure_connection">सुरक्षित कनेक्शन</string>
@@ -94,7 +94,7 @@
     <string name="settings_quick_action_button_position_top_left">ऊपर बाएँ</string>
     <string name="settings_quick_action_button_position_top_right">ऊपर दाएँ</string>
     <string name="settings_start_page">स्टार्ट पेज</string>
-    <string name="settings_start_page_count">%1$d/%2$d त्वरित लिंक कॉन्फ़िगर किए गए</string>
+    <string name="settings_start_page_count">%1$d त्वरित लिंक कॉन्फ़िगर किए गए</string>
     <string name="settings_start_page_background_default">पृष्ठभूमि: डिफ़ॉल्ट ग्रेडिएंट</string>
     <string name="settings_start_page_background_custom">पृष्ठभूमि: कस्टम छवि चयनित</string>
     <string name="settings_start_page_choose_background">पृष्ठभूमि चुनें</string>
@@ -175,7 +175,6 @@
     <string name="tab_manager_blank_title">स्टार्ट पेज</string>
     <string name="tab_manager_blank_subtitle">एक नया टैब तैयार है।</string>
     <string name="tab_manager_close">टैब बंद करें</string>
-    <string name="tab_manager_max_tabs">आप अधिकतम %1$d टैब खुले रख सकते हैं।</string>
     <string name="home_page_set">होम पेज अपडेट किया गया</string>
     <string name="home_page_cleared">होम पेज साफ़ किया गया</string>
     <string name="home_page_unavailable">पहले कोई वेबसाइट खोलें।</string>
@@ -186,7 +185,7 @@
     <string name="location_upgrade_btn_precise">सटीक पर अपग्रेड करें</string>
     <string name="location_upgrade_btn_approximate">अनुमानित रखें</string>
     <string name="ssl_error_title">सुरक्षा चेतावनी</string>
-    <string name="ssl_error_message">AABrowser ने इस वेबसाइट (%1$s) के सुरक्षा प्रमाणपत्र में एक समस्या का पता लगाया है।\n\nयह कनेक्शन सुरक्षित नहीं है, और कोई आपके डेटा को इंटरसेप्ट करने की कोशिश कर सकता है।</string>
+    <string name="ssl_error_message">z12 Browser ने इस वेबसाइट (%1$s) के सुरक्षा प्रमाणपत्र में एक समस्या का पता लगाया है।\n\nयह कनेक्शन सुरक्षित नहीं है, और कोई आपके डेटा को इंटरसेप्ट करने की कोशिश कर सकता है।</string>
     <string name="ssl_error_reason_prefix">कारण:</string>
     <string name="ssl_error_expired">प्रमाणपत्र की अवधि समाप्त हो गई है।</string>
     <string name="ssl_error_idmismatch">प्रमाणपत्र होस्टनाम वेबसाइट के पते से मेल नहीं खाता।</string>
@@ -207,5 +206,5 @@
     <string name="settings_start_page_show_aa_anything_desc">स्टार्ट पेज पर परिचय कार्ड दिखाएँ</string>
     <string name="settings_start_page_about_aa_anything">AA Anything के बारे में</string>
     <string name="settings_start_page_about_aa_anything_desc">फ़ोन पर नवीनतम रिलीज़ खोलें</string>
-    <string name="local_network_permission_permanently_denied_hint">लोकल नेटवर्क एक्सेस ब्लॉक है। कृपया Android सेटिंग्स &gt; ऐप्स &gt; AABrowser &gt; अनुमतियाँ में जाकर आस-पास के डिवाइस की अनुमति दें।</string>
+    <string name="local_network_permission_permanently_denied_hint">लोकल नेटवर्क एक्सेस ब्लॉक है। कृपया Android सेटिंग्स &gt; ऐप्स &gt; z12 Browser &gt; अनुमतियाँ में जाकर आस-पास के डिवाइस की अनुमति दें।</string>
 </resources>
