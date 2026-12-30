@@ -1,35 +1,34 @@
-# z12 Browser 1.1.0
+# z12 Browser
 
-Version de test Android 10+ • app.z12.browser • versionCode 2
+Navigateur Android basé sur WebView avec un lecteur audio séparé. Ouvre une page, récupère l’adresse d’un flux HTTPS compatible et continue à l’écouter en arrière-plan.
 
-## Utilisation
-1. À l’arrêt, lance une piste dans une page, puis ouvre le menu et choisis « Lecteur • Audio en conduite ». Le lecteur met en pause le premier média HTTPS détecté et propose son adresse et sa position. Tu peux aussi coller une adresse HTTPS directe.
-2. Appuie sur « Charger ». Le mode audio seul est sélectionné par défaut. Utilise la notification multimédia pour faire une pause, reprendre ou arrêter. Le son peut continuer quand tu quittes le lecteur. « Stop » libère le flux.
-3. Sur le téléphone, « Voix » ouvre le service de reconnaissance du système. Dis « lecture », « pause », « stop » ou « audio seul ». La reconnaissance peut transmettre ta voix au fournisseur configuré. En voiture, privilégie les commandes multimédias du système. Leur disponibilité dépend du véhicule et de l’assistant installé.
-4. Une fois stationné, « Vidéo à l’arrêt » affiche l’image du flux courant. La sortie vidéo se détache lors de la mise en pause de l’activité et se rattache à son retour si tu avais sélectionné la vidéo. La lecture audio continue sans recommencer au début. Une pause volontaire reste une pause.
-5. Pour un passager, ouvre « Passager • QR de la page » avant le départ. Le passager scanne le code sur son téléphone ou sa tablette et ouvre la page dans son propre navigateur. Le QR partage l’adresse, sans les cookies ni une session synchronisée. Évite de partager les liens privés contenant un jeton d’accès.
+**1.1.0 · Version de test · Android 10 minimum déclaré · GPL v3**
 
-## Compatibilité
-- Android Auto projeté contrôle la disponibilité de l’activité. Le téléphone ne reçoit ici aucun signal fiable de stationnement. Le retour de l’activité peut avoir une autre cause. Le mode audio seul reste sélectionné jusqu’au choix manuel de la vidéo.
-- Sur Android Automotive OS, le lecteur tient aussi compte des restrictions vidéo fournies par le véhicule. En l’absence de ces informations sur Automotive OS, il garde la vidéo désactivée.
-- Le service de lecture et les commandes concernent le lecteur intégré. Les flux protégés, les adresses blob, les lecteurs dans une iframe, les sites nécessitant des cookies ou un en-tête particulier et certains flux en direct peuvent être incompatibles. Les formats dépendent du MediaPlayer du téléphone.
-- Cette version retire les déclarations de navigation GPS et d’optimisation pour la conduite du navigateur. La présence de l’application dans Android Auto dépend de l’hôte, de la distribution et des règles de Google. Aucun test sur véhicule ni sur appareil physique.
+[Guide utilisateur](docs/guide.md) · [Compilation et tests](docs/developpement.md) · [Historique](CHANGELOG.md) · [Licence](LICENSE)
 
+> [!IMPORTANT]
+> Prépare la lecture avant le départ. Utilise le navigateur et la vidéo uniquement lorsque le véhicule est stationné. Android Auto décide si l’application peut apparaître sur l’écran du véhicule. Cette version n’a pas été testée sur téléphone physique ni en voiture.
 
-Version indépendante de [AABrowser 3.5 par Kododake et ses contributeurs](https://github.com/kododake/AABrowser/tree/d805f0c). Licence GPL v3, voir LICENSE. Les liens de dons et de sponsoring intégrés concernent le projet original.
+## Installer et essayer
 
-## Modifications du 30 décembre 2026
+1. Si tu disposes de l’APK de test, [vérifie son origine et installe-le](docs/guide.md#installation). Tu peux aussi [compiler le projet](docs/developpement.md#compiler).
+2. Dans le menu, ouvre **Lecteur • Audio en conduite**. Colle l’adresse HTTPS directe d’un fichier MP3 accessible sans connexion à un compte.
+3. Appuie sur **Charger**, puis reviens à l’accueil Android. Utilise la notification multimédia pour suspendre ou arrêter la lecture.
 
-- Identifiant Android distinct `app.z12.browser`, icône z12 et nom personnalisé.
-- Android 10 (API 29) minimum déclaré. Les versions antérieures à Android 15 restent expérimentales.
-- Un emplacement supplémentaire apparaît quand la page d’accueil est pleine.
-- Ouverture et restauration des onglets sans plafond fixe. Chaque onglet consomme de la mémoire.
-- Suppression du suivi Umami. Les sites consultés et leurs services tiers peuvent toujours collecter des données.
+**Mises à jour** — En 1.1.0, le bouton intégré consulte encore les versions du projet AABrowser. Pour z12 Browser, vérifie les [publications de ce dépôt](https://github.com/zakibelm/Z12-browser/releases). Une publication peut ne contenir que les sources.
 
-## Compilation
+## Que permet cette version ?
 
-Utiliser JDK 21, le SDK Android 37.2 et les outils de compilation 37.0.0. Configurer ANDROID_HOME puis lancer `bash gradlew :app:assembleDebug`. Le résultat de test se trouve dans app/build/outputs/apk/debug. Conserver sa propre clé de signature pour les mises à jour.
+| Fonction | Comportement |
+| --- | --- |
+| Accueil et onglets | Les raccourcis et les onglets n’ont plus de plafond fixe. La mémoire disponible reste une limite. |
+| Audio | Le lecteur Android prend en charge les flux directs compatibles. Les lecteurs web protégés peuvent empêcher le transfert. |
+| Voix | Le bouton **Voix** lance la reconnaissance en français pour la lecture, la pause, l’arrêt et le mode audio seul. |
+| Vidéo | Le lecteur démarre en audio seul. La réapparition de l’image dépend du mode choisi et des restrictions du système. |
+| Passager | Un QR code ouvre la page sur un deuxième appareil, avec sa propre session. |
 
-## Vérification sur appareil
+## Origine et confidentialité
 
-Installer à côté de l’original. Épingler sept sites différents, déplacer le dernier puis rouvrir l’application. Activer la restauration, ouvrir neuf onglets puis relancer. Tester une vidéo HTML5 en plein écran sur un véhicule stationné. Les règles Android Auto, les autorisations du système, les certificats et les DRM restent applicables. Ne pas utiliser en conduisant.
+Ce projet dérive de [AABrowser 3.5, par Kododake et ses contributeurs](https://github.com/kododake/AABrowser/tree/d805f0c). Les liens de soutien intégrés concernent le projet d’origine. Le code est distribué sous [GNU GPL v3](LICENSE).
+
+Le suivi Umami de l’application a été retiré. Les sites, les fournisseurs de flux et le service vocal peuvent traiter des données. Consulte la [section sur la confidentialité](docs/guide.md#confidentialité) avant de partager un lien ou un rapport de bug.

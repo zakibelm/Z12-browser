@@ -1,5 +1,22 @@
-# Changelog
+# Historique de z12 Browser
 
-## Unreleased
+## 1.1.0 · version de test 2
+
+- Lecteur de flux HTTPS directs en arrière-plan avec notification et commandes vocales en français.
+- Audio seul par défaut et gestion de l’image selon le cycle de vie du lecteur et les restrictions Android Automotive OS.
+- Accès au partage par QR code depuis le menu passager.
+- Retrait des déclarations de navigation GPS et d’optimisation du navigateur pour la conduite.
+
+## 1.0.0 · version de test 1
+
+- Création du dérivé de [AABrowser 3.5](https://github.com/kododake/AABrowser/tree/d805f0c) avec l’identifiant `app.z12.browser` et une icône distincte.
+- Minimum Android déclaré abaissé à Android 10.
+- Retrait des plafonds de six raccourcis et huit onglets, ainsi que du suivi Umami.
+
+## Notes héritées du projet AABrowser
+
+Ces notes proviennent du dépôt d’origine. Leur statut de publication concerne AABrowser.
+
+### Unreleased
 - Added new User Agent profiles (Firefox, Edge, Samsung Internet).
 - Added a Custom User Agent profile with user-defined string.
